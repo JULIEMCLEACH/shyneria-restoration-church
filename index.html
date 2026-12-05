@@ -23,6 +23,48 @@ section p{line-height:1.6;white-space:pre-line}
 section a.button{margin:12px 0}
 footer{font-size:.9rem;color:#5c6c55;margin:32px 0}
 
+/* Luci Lu Ladybug Button */
+
+.ladybug-button{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:10px;
+padding:10px;
+background:#fffdf8;
+border:2px solid #b3262d;
+border-radius:16px;
+color:#284222;
+text-decoration:none;
+min-height:85px;
+transition:transform .2s,background .2s;
+}
+
+.ladybug-button:hover,
+.ladybug-button:focus{
+background:#fff0e8;
+transform:translateY(-2px);
+}
+
+.ladybug-button svg{
+width:65px;
+height:65px;
+flex-shrink:0;
+}
+
+.ladybug-text{
+font:bold 1rem Georgia,serif;
+text-align:left;
+line-height:1.3;
+}
+
+.ladybug-text small{
+display:block;
+font-size:.85rem;
+margin-top:5px;
+color:#a32128;
+}
+
 .coloring-area{
 max-width:640px;
 margin:0 auto 36px;
@@ -116,6 +158,14 @@ color:#3c6334;
 margin:24px 0 8px;
 }
 
+@media(min-width:401px){
+nav .story-link{grid-column:1;grid-row:1}
+nav .mission-link{grid-column:2;grid-row:1}
+nav .ladybug-button{grid-column:1;grid-row:2}
+nav .library-link{grid-column:2;grid-row:2;display:flex;align-items:center;justify-content:center}
+nav .contact-link{grid-column:1/-1;grid-row:3}
+}
+
 @media(max-width:400px){
 nav{grid-template-columns:1fr}
 .hero{width:100%}
@@ -128,10 +178,52 @@ nav{grid-template-columns:1fr}
 <img class="hero" src="/images/shyneria-logo.jpg" alt="Welcome to Shyneria — Open to Find a Kingdom Inside, with mushrooms, acorns and vines">
 
 <nav aria-label="Main navigation">
-<a class="button" href="#our-story">Our Story</a>
-<a class="button" href="#our-mission">Our Mission</a>
-<a class="button" href="#library">Library</a>
-<a class="button" href="#contact-us">Contact Us</a>
+
+<a class="button story-link" href="#our-story">Our Story</a>
+
+<a class="ladybug-button" href="why-ai.html">
+
+<svg viewBox="0 0 100 100" aria-hidden="true">
+
+<path d="M40 24 Q25 0 18 13 M60 24 Q75 0 82 13"
+fill="none" stroke="#171717" stroke-width="4" stroke-linecap="round"/>
+
+<path d="M25 40 L9 32 M75 40 L91 32
+M25 58 L9 50 M75 58 L91 50
+M25 76 L9 68 M75 76 L91 68"
+stroke="#171717" stroke-width="5" stroke-linecap="round"/>
+
+<circle cx="50" cy="25" r="19" fill="#171717"/>
+
+<ellipse cx="50" cy="59" rx="35" ry="37"
+fill="#d52228" stroke="#171717" stroke-width="3"/>
+
+<path d="M50 24 V95" stroke="#171717" stroke-width="3"/>
+
+<g fill="#171717">
+<circle cx="32" cy="40" r="7"/>
+<circle cx="68" cy="40" r="7"/>
+<circle cx="28" cy="62" r="7"/>
+<circle cx="72" cy="62" r="7"/>
+<circle cx="39" cy="79" r="7"/>
+<circle cx="61" cy="79" r="7"/>
+</g>
+
+<circle cx="43" cy="14" r="3" fill="white"/>
+<circle cx="57" cy="14" r="3" fill="white"/>
+
+</svg>
+
+<span class="ladybug-text">
+Click Me &amp; Discover Why AI!
+<small>Meet Luci Lu</small>
+</span>
+
+</a>
+
+<a class="button mission-link" href="#our-mission">Our Mission</a>
+<a class="button library-link" href="#library">Library</a>
+<a class="button contact-link" href="#contact-us">Contact Us</a>
 <a class="button bulletin" href="bulletin.html">Bulletin</a>
 <a class="button big-top" href="big-top-ideas.html">Shyneria's Big Top Ideas</a>
 <a class="button kitchen" href="recipes.html">Shyneria's Big Top Kitchen Experiments</a>
