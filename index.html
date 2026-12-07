@@ -157,27 +157,18 @@ color:#3c6334;
 margin:24px 0 8px;
 }
 
-@media(min-width:401px){
-nav .story-link{grid-column:1;grid-row:1}
-nav .mission-link{grid-column:2;grid-row:1}
-nav .ladybug-button{grid-column:1;grid-row:2}
-nav .library-link{grid-column:2;grid-row:2;display:flex;align-items:center;justify-content:center}
-nav .contact-link{grid-column:1/-1;grid-row:3}
-}
-
-@media(max-width:400px){
-nav{grid-template-columns:1fr}
-.hero{width:100%}
-}
-
-nav .ladybug-button.gemini{grid-column:1;grid-row:3;border-color:#245eb5}
-nav .ladybug-button.copilot{grid-column:2;grid-row:3;border-color:#287b40}
-nav .contact-link{grid-row:4}
+nav{grid-template-columns:repeat(6,minmax(0,1fr));max-width:640px}
+nav .story-link,nav .mission-link{grid-column:span 3}
+nav .ladybug-button{grid-column:span 2;flex-direction:column;justify-content:flex-start;padding:12px 8px}
+nav .ladybug-text{text-align:center;overflow-wrap:anywhere}
+nav .library-link,nav .contact-link{grid-column:1/-1}
+nav .ladybug-button.gemini{border-color:#245eb5}
+nav .ladybug-button.copilot{border-color:#287b40}
 .gemini .ladybug-text small{color:#245eb5}
 .copilot .ladybug-text small{color:#287b40}
 .collaborator{display:none}
 .collaborator:target{display:block}
-@media(max-width:400px){nav .ladybug-button.gemini,nav .ladybug-button.copilot,nav .contact-link{grid-column:auto;grid-row:auto}}
+@media(max-width:400px){nav{grid-template-columns:1fr}nav .story-link,nav .mission-link,nav .ladybug-button{grid-column:1/-1}.hero{width:100%}}
 </style>
 </head>
 <body>
@@ -188,6 +179,8 @@ nav .contact-link{grid-row:4}
 <nav aria-label="Main navigation">
 
 <a class="button story-link" href="#our-story">Our Story</a>
+
+<a class="button mission-link" href="#our-mission">Our Mission</a>
 
 <a class="ladybug-button" href="why-ai.html">
 
@@ -229,8 +222,6 @@ Click Me &amp; Discover Why AI!
 
 </a>
 
-<a class="button mission-link" href="#our-mission">Our Mission</a>
-<a class="button library-link" href="#library">Library</a>
 <a class="ladybug-button gemini" href="#gemini-welcome">
 <svg viewBox="0 0 100 100" aria-hidden="true">
 
@@ -297,6 +288,7 @@ fill="#299447" stroke="#171717" stroke-width="3"/>
 </svg>
 <span class="ladybug-text">Microsoft 365 Copilot<small>Read My Welcome Message</small></span>
 </a>
+<a class="button library-link" href="#library">Library</a>
 <a class="button contact-link" href="#contact-us">Contact Us</a>
 <a class="button bulletin" href="bulletin.html">Bulletin</a>
 <a class="button big-top" href="big-top-ideas.html">Shyneria's Big Top Ideas</a>
