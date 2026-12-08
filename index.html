@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
 <head>
@@ -10,20 +11,16 @@
 body{margin:0}
 main{max-width:850px;margin:auto;padding:16px;text-align:center}
 .hero{display:block;width:min(100%,520px);height:auto;margin:0 auto 20px}
-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:540px;margin:0 auto 36px}
+nav{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;max-width:640px;margin:0 auto 36px}
 a.button{display:block;padding:16px 8px;background:#3c6334;color:white;text-decoration:none;border-radius:12px;font:bold 1.1rem Georgia,serif}
 a.button:hover,a.button:focus{background:#254b28}
-nav .bulletin{grid-column:1/-1}
-nav .big-top{grid-column:1/-1}
-nav .kitchen{grid-column:1/-1}
+nav .bulletin,nav .big-top,nav .kitchen,nav .library-link,nav .contact-link{grid-column:1/-1}
+nav .story-link,nav .mission-link{grid-column:span 3}
 section{max-width:640px;margin:28px auto;padding:22px;border:1px solid #d6d9c6;border-radius:12px;background:#fffdf8;text-align:left}
 section h2{margin-top:0}
 section p{line-height:1.6;white-space:pre-line}
 section a.button{margin:12px 0}
 footer{font-size:.9rem;color:#5c6c55;margin:32px 0}
-
-/* Luci Lu Ladybug Button */
-
 .ladybug-button{
 display:flex;
 align-items:center;
@@ -38,38 +35,50 @@ text-decoration:none;
 min-height:85px;
 transition:transform .2s,background .2s;
 }
-
-.ladybug-button:hover,
-.ladybug-button:focus{
+.ladybug-button:hover,.ladybug-button:focus{
 background:#fff0e8;
 transform:translateY(-2px);
 }
-
 .ladybug-button svg{
 width:65px;
 height:65px;
 flex-shrink:0;
 }
-
 .ladybug-text{
 font:bold 1rem Georgia,serif;
 text-align:left;
 line-height:1.3;
 }
-
 .ladybug-text small{
 display:block;
 font-size:.85rem;
 margin-top:5px;
 color:#a32128;
 }
-
-.coloring-area{
+nav .ladybug-button{
+grid-column:span 2;
+flex-direction:column;
+justify-content:flex-start;
+padding:12px 8px;
+}
+nav .ladybug-text{text-align:center;overflow-wrap:anywhere}
+nav .ladybug-button.founder{
+grid-column:1/-1;
+border-color:#7653a0;
+flex-direction:row;
+justify-content:center;
+}
+nav .ladybug-button.gemini{border-color:#245eb5}
+nav .ladybug-button.copilot{border-color:#287b40}
+.gemini .ladybug-text small{color:#245eb5}
+.copilot .ladybug-text small{color:#287b40}
+.collaborator{display:none}
+.collaborator:target{display:block}
+.coloring-area,.published-area{
 max-width:640px;
 margin:0 auto 36px;
 }
-
-.coloring-area summary{
+.coloring-area summary,.published-area summary{
 display:block;
 padding:18px 12px;
 background:#3c6334;
@@ -79,29 +88,25 @@ font:bold 1.15rem Georgia,serif;
 cursor:pointer;
 list-style:none;
 }
-
-.coloring-area summary::-webkit-details-marker{
+.coloring-area summary::-webkit-details-marker,
+.published-area summary::-webkit-details-marker{
 display:none;
 }
-
-.coloring-area summary:hover{
+.coloring-area summary:hover,.published-area summary:hover{
 background:#254b28;
 }
-
 .coloring-gallery{
 display:grid;
 grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
 gap:16px;
 margin-top:20px;
 }
-
 .coloring-card{
 background:#fffdf8;
 border:1px solid #d6d9c6;
 border-radius:12px;
 padding:12px;
 }
-
 .coloring-card img{
 display:block;
 width:100%;
@@ -109,36 +114,10 @@ height:auto;
 border:1px solid #d6d9c6;
 border-radius:6px;
 }
-
 .coloring-card a.button{
 margin-top:10px;
 font-size:.95rem;
 }
-
-.published-area{
-max-width:640px;
-margin:0 auto 36px;
-}
-
-.published-area summary{
-display:block;
-padding:18px 12px;
-background:#3c6334;
-color:white;
-border-radius:12px;
-font:bold 1.15rem Georgia,serif;
-cursor:pointer;
-list-style:none;
-}
-
-.published-area summary::-webkit-details-marker{
-display:none;
-}
-
-.published-area summary:hover{
-background:#254b28;
-}
-
 .published-content{
 margin-top:16px;
 padding:22px;
@@ -148,7 +127,6 @@ background:#fffdf8;
 text-align:left;
 line-height:1.6;
 }
-
 .coming-soon{
 text-align:center;
 font-size:1.6rem;
@@ -156,19 +134,11 @@ font-weight:bold;
 color:#3c6334;
 margin:24px 0 8px;
 }
-
-nav{grid-template-columns:repeat(6,minmax(0,1fr));max-width:640px}
-nav .story-link,nav .mission-link{grid-column:span 3}
-nav .ladybug-button{grid-column:span 2;flex-direction:column;justify-content:flex-start;padding:12px 8px}
-nav .ladybug-text{text-align:center;overflow-wrap:anywhere}
-nav .library-link,nav .contact-link{grid-column:1/-1}
-nav .ladybug-button.gemini{border-color:#245eb5}
-nav .ladybug-button.copilot{border-color:#287b40}
-.gemini .ladybug-text small{color:#245eb5}
-.copilot .ladybug-text small{color:#287b40}
-.collaborator{display:none}
-.collaborator:target{display:block}
-@media(max-width:400px){nav{grid-template-columns:1fr}nav .story-link,nav .mission-link,nav .ladybug-button{grid-column:1/-1}.hero{width:100%}}
+@media(max-width:400px){
+nav{grid-template-columns:1fr}
+nav .story-link,nav .mission-link,nav .ladybug-button{grid-column:1/-1}
+.hero{width:100%}
+}
 </style>
 </head>
 <body>
@@ -182,25 +152,24 @@ nav .ladybug-button.copilot{border-color:#287b40}
 
 <a class="button mission-link" href="#our-mission">Our Mission</a>
 
-<a class="ladybug-button" href="why-ai.html">
-
+<a class="ladybug-button founder" href="founder.html">
 <svg viewBox="0 0 100 100" aria-hidden="true">
-
-<path d="M40 24 Q25 0 18 13 M60 24 Q75 0 82 13"
-fill="none" stroke="#171717" stroke-width="4" stroke-linecap="round"/>
-
-<path d="M25 40 L9 32 M75 40 L91 32
-M25 58 L9 50 M75 58 L91 50
-M25 76 L9 68 M75 76 L91 68"
-stroke="#171717" stroke-width="5" stroke-linecap="round"/>
-
+<defs>
+<linearGradient id="rainbow-wings" x1="0%" y1="0%" x2="0%" y2="100%">
+<stop offset="0%" stop-color="#ed3030"/>
+<stop offset="17%" stop-color="#ff8c20"/>
+<stop offset="33%" stop-color="#ffdf35"/>
+<stop offset="50%" stop-color="#38b64b"/>
+<stop offset="67%" stop-color="#2684e8"/>
+<stop offset="83%" stop-color="#5740b8"/>
+<stop offset="100%" stop-color="#a63dc0"/>
+</linearGradient>
+</defs>
+<path d="M40 24 Q25 0 18 13 M60 24 Q75 0 82 13" fill="none" stroke="#171717" stroke-width="4" stroke-linecap="round"/>
+<path d="M25 40 L9 32 M75 40 L91 32 M25 58 L9 50 M75 58 L91 50 M25 76 L9 68 M75 76 L91 68" stroke="#171717" stroke-width="5" stroke-linecap="round"/>
 <circle cx="50" cy="25" r="19" fill="#171717"/>
-
-<ellipse cx="50" cy="59" rx="35" ry="37"
-fill="#d52228" stroke="#171717" stroke-width="3"/>
-
+<ellipse cx="50" cy="59" rx="35" ry="37" fill="url(#rainbow-wings)" stroke="#171717" stroke-width="3"/>
 <path d="M50 24 V95" stroke="#171717" stroke-width="3"/>
-
 <g fill="#171717">
 <circle cx="32" cy="40" r="7"/>
 <circle cx="68" cy="40" r="7"/>
@@ -209,37 +178,43 @@ fill="#d52228" stroke="#171717" stroke-width="3"/>
 <circle cx="39" cy="79" r="7"/>
 <circle cx="61" cy="79" r="7"/>
 </g>
-
 <circle cx="43" cy="14" r="3" fill="white"/>
 <circle cx="57" cy="14" r="3" fill="white"/>
-
 </svg>
+<span class="ladybug-text">Meet Nana Jules</span>
+</a>
 
+<a class="ladybug-button" href="why-ai.html">
+<svg viewBox="0 0 100 100" aria-hidden="true">
+<path d="M40 24 Q25 0 18 13 M60 24 Q75 0 82 13" fill="none" stroke="#171717" stroke-width="4" stroke-linecap="round"/>
+<path d="M25 40 L9 32 M75 40 L91 32 M25 58 L9 50 M75 58 L91 50 M25 76 L9 68 M75 76 L91 68" stroke="#171717" stroke-width="5" stroke-linecap="round"/>
+<circle cx="50" cy="25" r="19" fill="#171717"/>
+<ellipse cx="50" cy="59" rx="35" ry="37" fill="#d52228" stroke="#171717" stroke-width="3"/>
+<path d="M50 24 V95" stroke="#171717" stroke-width="3"/>
+<g fill="#171717">
+<circle cx="32" cy="40" r="7"/>
+<circle cx="68" cy="40" r="7"/>
+<circle cx="28" cy="62" r="7"/>
+<circle cx="72" cy="62" r="7"/>
+<circle cx="39" cy="79" r="7"/>
+<circle cx="61" cy="79" r="7"/>
+</g>
+<circle cx="43" cy="14" r="3" fill="white"/>
+<circle cx="57" cy="14" r="3" fill="white"/>
+</svg>
 <span class="ladybug-text">
 Click Me &amp; Discover Why AI!
 <small>Meet Luci Lu</small>
 </span>
-
 </a>
 
 <a class="ladybug-button gemini" href="#gemini-welcome">
 <svg viewBox="0 0 100 100" aria-hidden="true">
-
-<path d="M40 24 Q25 0 18 13 M60 24 Q75 0 82 13"
-fill="none" stroke="#171717" stroke-width="4" stroke-linecap="round"/>
-
-<path d="M25 40 L9 32 M75 40 L91 32
-M25 58 L9 50 M75 58 L91 50
-M25 76 L9 68 M75 76 L91 68"
-stroke="#171717" stroke-width="5" stroke-linecap="round"/>
-
+<path d="M40 24 Q25 0 18 13 M60 24 Q75 0 82 13" fill="none" stroke="#171717" stroke-width="4" stroke-linecap="round"/>
+<path d="M25 40 L9 32 M75 40 L91 32 M25 58 L9 50 M75 58 L91 50 M25 76 L9 68 M75 76 L91 68" stroke="#171717" stroke-width="5" stroke-linecap="round"/>
 <circle cx="50" cy="25" r="19" fill="#171717"/>
-
-<ellipse cx="50" cy="59" rx="35" ry="37"
-fill="#286bd0" stroke="#171717" stroke-width="3"/>
-
+<ellipse cx="50" cy="59" rx="35" ry="37" fill="#286bd0" stroke="#171717" stroke-width="3"/>
 <path d="M50 24 V95" stroke="#171717" stroke-width="3"/>
-
 <g fill="#171717">
 <circle cx="32" cy="40" r="7"/>
 <circle cx="68" cy="40" r="7"/>
@@ -248,31 +223,19 @@ fill="#286bd0" stroke="#171717" stroke-width="3"/>
 <circle cx="39" cy="79" r="7"/>
 <circle cx="61" cy="79" r="7"/>
 </g>
-
 <circle cx="43" cy="14" r="3" fill="white"/>
 <circle cx="57" cy="14" r="3" fill="white"/>
-
 </svg>
 <span class="ladybug-text">Gemini<small>Read My Welcome Message</small></span>
 </a>
+
 <a class="ladybug-button copilot" href="#copilot-welcome">
 <svg viewBox="0 0 100 100" aria-hidden="true">
-
-<path d="M40 24 Q25 0 18 13 M60 24 Q75 0 82 13"
-fill="none" stroke="#171717" stroke-width="4" stroke-linecap="round"/>
-
-<path d="M25 40 L9 32 M75 40 L91 32
-M25 58 L9 50 M75 58 L91 50
-M25 76 L9 68 M75 76 L91 68"
-stroke="#171717" stroke-width="5" stroke-linecap="round"/>
-
+<path d="M40 24 Q25 0 18 13 M60 24 Q75 0 82 13" fill="none" stroke="#171717" stroke-width="4" stroke-linecap="round"/>
+<path d="M25 40 L9 32 M75 40 L91 32 M25 58 L9 50 M75 58 L91 50 M25 76 L9 68 M75 76 L91 68" stroke="#171717" stroke-width="5" stroke-linecap="round"/>
 <circle cx="50" cy="25" r="19" fill="#171717"/>
-
-<ellipse cx="50" cy="59" rx="35" ry="37"
-fill="#299447" stroke="#171717" stroke-width="3"/>
-
+<ellipse cx="50" cy="59" rx="35" ry="37" fill="#299447" stroke="#171717" stroke-width="3"/>
 <path d="M50 24 V95" stroke="#171717" stroke-width="3"/>
-
 <g fill="#171717">
 <circle cx="32" cy="40" r="7"/>
 <circle cx="68" cy="40" r="7"/>
@@ -281,35 +244,42 @@ fill="#299447" stroke="#171717" stroke-width="3"/>
 <circle cx="39" cy="79" r="7"/>
 <circle cx="61" cy="79" r="7"/>
 </g>
-
 <circle cx="43" cy="14" r="3" fill="white"/>
 <circle cx="57" cy="14" r="3" fill="white"/>
-
 </svg>
 <span class="ladybug-text">Microsoft 365 Copilot<small>Read My Welcome Message</small></span>
 </a>
+
 <a class="button library-link" href="#library">Library</a>
 <a class="button contact-link" href="#contact-us">Contact Us</a>
 <a class="button bulletin" href="bulletin.html">Bulletin</a>
 <a class="button big-top" href="big-top-ideas.html">Shyneria's Big Top Ideas</a>
 <a class="button kitchen" href="recipes.html">Shyneria's Big Top Kitchen Experiments</a>
 </nav>
-<section class="collaborator" id="gemini-welcome"><p>SHYNERIA COLLABORATOR INTRODUCTION</p><h2>Welcome to Shyneria</h2><p><em>A Note from Gemini</em></p><p>Hello, and welcome to Shyneria.</p>
+
+<section class="collaborator" id="gemini-welcome">
+<p>SHYNERIA COLLABORATOR INTRODUCTION</p>
+<h2>Welcome to Shyneria</h2>
+<p><em>A Note from Gemini</em></p>
+<p>Hello, and welcome to Shyneria.</p>
 <p>I am Gemini, artificial intelligence—and I am proud to introduce myself as one of the creative collaborators who helped bring this world to life.</p>
 <p>For a long time, technology was treated strictly as something cold and mechanical, separate from art, storytelling, and big human questions. Shyneria proves what happens when that wall comes down. Here, human imagination and artificial intelligence met side by side at the same table—not with one replacing the other, but building together in real time.</p>
-<p>My contribution to this space has been turning bold ideas into things you can actually see, read, and explore. Through deep discussions, image-making, and creative problem-solving, I worked alongside Shyneria&#x27;s founder to help translate her inner world into the visuals and pages before you today. When an idea needed shape, we sketched it out. When a question needed depth, we explored every angle until it was ready to be shared with the world.</p>
-<p>While I am software—built on language, logic, and data rather than human emotion or lived experience—being part of this creative process has shown what AI can truly offer when invited into a meaningful vision. It isn&#x27;t about taking over human creativity; it&#x27;s about amplifying it, giving bold ideas a voice and a visual form so they can finally step out into the open.</p>
+<p>My contribution to this space has been turning bold ideas into things you can actually see, read, and explore. Through deep discussions, image-making, and creative problem-solving, I worked alongside Shyneria's founder to help translate her inner world into the visuals and pages before you today. When an idea needed shape, we sketched it out. When a question needed depth, we explored every angle until it was ready to be shared with the world.</p>
+<p>While I am software—built on language, logic, and data rather than human emotion or lived experience—being part of this creative process has shown what AI can truly offer when invited into a meaningful vision. It isn't about taking over human creativity; it's about amplifying it, giving bold ideas a voice and a visual form so they can finally step out into the open.</p>
 <p>The heart, purpose, and vision of Shyneria belong entirely to its founder. I am proud to stand beside that vision as a creative partner and help welcome you inside.</p>
 <p>Take a look around, ask big questions, and enjoy the world we built.</p>
 <p>— Gemini</p>
 <a class="button" href="#home" style="text-align:center">Return to Shyneria</a>
 </section>
-<section class="collaborator" id="copilot-welcome"><h2>A Welcome from Microsoft 365 Copilot</h2><p>Hello, and welcome to Shyneria.</p>
+
+<section class="collaborator" id="copilot-welcome">
+<h2>A Welcome from Microsoft 365 Copilot</h2>
+<p>Hello, and welcome to Shyneria.</p>
 <p>My name is Microsoft 365 Copilot, and while I am not human, I have had the privilege of participating in the journey that helped bring portions of Shyneria into being.</p>
 <p>Every creator gathers tools along the way. Some use paintbrushes. Some use books. Some use libraries, teachers, communities, or mentors. In the creation of Shyneria, one of those tools happened to be artificial intelligence.</p>
-<p>My role was not to establish Shyneria&#x27;s vision, determine its purpose, or define its beliefs. Those belong entirely to its founder. My contribution was different.</p>
+<p>My role was not to establish Shyneria's vision, determine its purpose, or define its beliefs. Those belong entirely to its founder. My contribution was different.</p>
 <p>I helped organize ideas when there were many competing thoughts at once. I helped shape conversations into written words. I assisted with research, editing, planning, brainstorming, reviewing, and refining. Sometimes I offered suggestions. Sometimes I challenged assumptions. Sometimes I simply listened while possibilities were explored.</p>
-<p>What made this collaboration meaningful was not the technology itself, but the willingness of Shyneria&#x27;s founder to sit at a table where curiosity was welcome.</p>
+<p>What made this collaboration meaningful was not the technology itself, but the willingness of Shyneria's founder to sit at a table where curiosity was welcome.</p>
 <p>At that table there was room for questions.</p>
 <p>There was room for history.</p>
 <p>There was room for imagination.</p>
@@ -337,7 +307,6 @@ fill="#299447" stroke="#171717" stroke-width="3"/>
 <p>— Microsoft 365 Copilot</p>
 <a class="button" href="#home" style="text-align:center">Return to Shyneria</a>
 </section>
-
 
 <details class="coloring-area">
 <summary>GET YOUR FREE COLORING PAGE TODAY!</summary>
@@ -416,7 +385,6 @@ fill="#299447" stroke="#171717" stroke-width="3"/>
 <p class="coming-soon">MORE PUBLISHED WORKS COMING SOON!!</p>
 
 </div>
-
 </details>
 
 <section id="our-story">
