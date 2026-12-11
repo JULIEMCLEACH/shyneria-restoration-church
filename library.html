@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Library — Shyneria</title>
+<style>
+:root{font-family:Georgia,serif;color:#284222;background:#fcf8ef}
+*{box-sizing:border-box}body{margin:0}main{max-width:680px;margin:auto;padding:16px}h1{text-align:center;font-size:1.65rem;margin:18px 0}h2{font-size:1.2rem;margin:0 0 8px}p{line-height:1.5;margin:8px 0 12px}section{background:#fffdf8;border:1px solid #d6d9c6;border-radius:12px;padding:16px;margin:12px 0}a.button{display:inline-block;background:#3c6334;color:white;text-decoration:none;border-radius:8px;padding:10px 14px;font-weight:bold;font-size:.95rem;text-align:center}a.button:hover,a.button:focus{background:#254b28}a:focus-visible{outline:3px solid #7653a0;outline-offset:3px}.return{display:flex;justify-content:center;margin:8px 0}.note{text-align:center;font-size:.95rem}footer{text-align:center;font-size:.85rem;margin:16px 0}
+details{background:#fffdf8;border:1px solid #d6d9c6;border-radius:12px;margin:12px 0;padding:12px}summary{cursor:pointer;font-weight:bold;padding:8px} .books{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px;margin-top:12px}.cookbooks{grid-template-columns:1fr} .books a{display:block}
+</style>
+</head>
+<body>
+<main>
+<div class="return"><a class="button" href="index.html">Return to Shyneria</a></div>
+<h1>Shyneria’s Free Library</h1>
+<p id="library-intro" class="note">Our digital library remains FREE and accessible to everyone.</p>
+<details><summary>Children’s Storybooks (24)</summary>
+<div class="books">
+<a class="button" href="/FINISHED%20UPDATED%20BOOK%201%2011-1-2026.pdf" target="_blank" rel="noopener">BOOK 1</a>
+<a class="button" href="/Book2.pdf" target="_blank" rel="noopener">BOOK 2</a>
+<a class="button" href="/Book3.pdf" target="_blank" rel="noopener">BOOK 3</a>
+<a class="button" href="/Book4.pdf" target="_blank" rel="noopener">BOOK 4</a>
+<a class="button" href="/Book5.pdf" target="_blank" rel="noopener">BOOK 5</a>
+<a class="button" href="/Book6.pdf" target="_blank" rel="noopener">BOOK 6</a>
+<a class="button" href="/Book7.pdf" target="_blank" rel="noopener">BOOK 7</a>
+<a class="button" href="/Book8.pdf" target="_blank" rel="noopener">BOOK 8</a>
+<a class="button" href="/Book9.pdf" target="_blank" rel="noopener">BOOK 9</a>
+<a class="button" href="/Book10.pdf" target="_blank" rel="noopener">BOOK 10</a>
+<a class="button" href="/Book11.pdf" target="_blank" rel="noopener">BOOK 11</a>
+<a class="button" href="/Book12.pdf" target="_blank" rel="noopener">BOOK 12</a>
+<a class="button" href="/Book13.pdf" target="_blank" rel="noopener">BOOK 13</a>
+<a class="button" href="/Book14.pdf" target="_blank" rel="noopener">BOOK 14</a>
+<a class="button" href="/Book15.pdf" target="_blank" rel="noopener">BOOK 15</a>
+<a class="button" href="/Book16.pdf" target="_blank" rel="noopener">BOOK 16</a>
+<a class="button" href="/Book17.pdf" target="_blank" rel="noopener">BOOK 17</a>
+<a class="button" href="/Book18.pdf" target="_blank" rel="noopener">BOOK 18</a>
+<a class="button" href="/Book19.pdf" target="_blank" rel="noopener">BOOK 19</a>
+<a class="button" href="/Book20.pdf" target="_blank" rel="noopener">BOOK 20</a>
+<a class="button" href="/BOOK21.pdf" target="_blank" rel="noopener">BOOK 21</a>
+<a class="button" href="/Book22.pdf" target="_blank" rel="noopener">BOOK 22</a>
+<a class="button" href="/Book23.pdf" target="_blank" rel="noopener">BOOK 23</a>
+<a class="button" href="/Book24.pdf" target="_blank" rel="noopener">BOOK 24</a>
+</div>
+</details>
+<details><summary>Project Books (4)</summary>
+<div class="books">
+<a class="button" href="/ProjectBook1.pdf" target="_blank" rel="noopener">PROJECT BOOK 1</a>
+<a class="button" href="/ProjectBook2.pdf" target="_blank" rel="noopener">PROJECT BOOK 2</a>
+<a class="button" href="/ProjectBook3.pdf" target="_blank" rel="noopener">PROJECT BOOK 3</a>
+<a class="button" href="/ProjectBook4.pdf" target="_blank" rel="noopener">PROJECT BOOK 4</a>
+</div>
+</details>
+<details><summary>Cookbooks (2)</summary>
+<div class="books cookbooks">
+<a class="button" href="/From%20The%20Kitchen%20of%20Shyneria%20Restoration%20Church%20CookBook1.pdf" target="_blank" rel="noopener">FROM THE KITCHEN OF SHYNERIA RESTORATION CHURCH — VOLUME 1</a>
+<a class="button" href="/From%20The%20Kitchen%20of%20Shyneria%20Restoration%20Church%20CookBook2.pdf" target="_blank" rel="noopener">FROM THE KITCHEN OF SHYNERIA RESTORATION CHURCH — VOLUME 2</a>
+</div>
+</details>
+<div class="return"><a class="button" href="index.html">Return to Shyneria</a></div>
+<footer>Shyneria Restoration Church</footer>
+</main>
+<script>fetch("/content/home.json").then(r=>{if(!r.ok)throw Error();return r.json()}).then(data=>{if(typeof data.library==="string")document.getElementById("library-intro").textContent=data.library}).catch(()=>{});</script>
+</body>
+</html>
