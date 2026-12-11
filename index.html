@@ -1,649 +1,310 @@
 
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Welcome to Shyneria</title>
 
 <style>
-:root{
-font-family:Georgia,serif;
-color:#284222;
-background:#fcf8ef;
+* {
+    box-sizing: border-box;
 }
-*{box-sizing:border-box}
-body{margin:0}
-main{
-max-width:680px;
-margin:auto;
-padding:12px;
-text-align:center;
+
+body {
+    margin: 0;
+    background: #fcf8ef;
+    color: #284222;
+    font-family: Georgia, serif;
+    text-align: center;
 }
-.hero{
-display:block;
-width:min(100%,300px);
-height:auto;
-margin:0 auto 12px;
+
+.kingdom {
+    position: relative;
+    width: 100%;
+    max-width: 850px;
+    margin: auto;
 }
-nav{
-display:grid;
-grid-template-columns:repeat(2,minmax(0,1fr));
-gap:8px;
-max-width:640px;
-margin:0 auto 12px;
-align-items:center;
+
+.kingdom img {
+    display: block;
+    width: 100%;
+    height: auto;
 }
-a.button{
-display:flex;
-align-items:center;
-justify-content:center;
-min-height:44px;
-padding:10px 8px;
-background:#3c6334;
-color:white;
-text-decoration:none;
-border-radius:12px;
-font:bold 1rem Georgia,serif;
-text-align:center;
+
+.portal {
+    position: absolute;
+    display: block;
+    border-radius: 20px;
+    cursor: pointer;
 }
-a.button:hover{background:#254b28}
-.illustrated{
-display:flex;
-align-items:center;
-justify-content:center;
-text-decoration:none;
-min-width:0;
-border-radius:12px;
+
+.portal:hover {
+    background: rgba(255,255,255,0.12);
 }
-.illustrated svg{
-display:block;
-width:min(100%,155px);
-height:auto;
+
+.portal:focus-visible {
+    outline: 4px solid #284222;
+    background: rgba(255,255,255,0.2);
 }
-.illustrated.single{
-grid-column:1/-1;
-justify-self:center;
-width:125px;
+
+.story {
+    left: 5%;
+    top: 23%;
+    width: 25%;
+    height: 14%;
 }
-.illustrated:hover svg{
-filter:brightness(1.08);
+
+.mission {
+    left: 71%;
+    top: 23%;
+    width: 27%;
+    height: 14%;
 }
-a:focus-visible,summary:focus-visible{
-outline:3px solid #284222;
-outline-offset:3px;
+
+.bulletin {
+    left: 34%;
+    top: 28%;
+    width: 31%;
+    height: 16%;
 }
-section{
-max-width:640px;
-margin:12px auto;
-padding:14px;
-border:1px solid #d6d9c6;
-border-radius:12px;
-background:#fffdf8;
-text-align:left;
+
+.founder {
+    left: 5%;
+    top: 38%;
+    width: 26%;
+    height: 14%;
 }
-section:not(:target){display:none}
-section h2{margin-top:0}
-section p{
-line-height:1.6;
-white-space:pre-line;
+
+.collaborators {
+    left: 68%;
+    top: 37%;
+    width: 28%;
+    height: 14%;
 }
-section a.button{margin:12px 0}
-.coloring-area{
-max-width:640px;
-margin:0 auto 12px;
+
+.library {
+    left: 3%;
+    top: 52%;
+    width: 26%;
+    height: 15%;
 }
-.coloring-area:not([open]){display:none}
-.coloring-area summary{
-cursor:pointer;
-font-weight:bold;
-padding:10px;
+
+.published {
+    left: 72%;
+    top: 52%;
+    width: 26%;
+    height: 16%;
 }
-.coloring-gallery{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(135px,1fr));
-gap:8px;
-margin-top:20px;
+
+.coloring {
+    left: 35%;
+    top: 66%;
+    width: 30%;
+    height: 15%;
 }
-.coloring-card{
-background:#fffdf8;
-border:1px solid #d6d9c6;
-border-radius:12px;
-padding:12px;
+
+.bigtop {
+    left: 3%;
+    top: 67%;
+    width: 31%;
+    height: 16%;
 }
-.coloring-card img{
-display:block;
-width:100%;
-height:auto;
-border:1px solid #d6d9c6;
-border-radius:6px;
+
+.kitchen {
+    left: 68%;
+    top: 68%;
+    width: 27%;
+    height: 16%;
 }
-.coloring-card a.button{
-margin-top:10px;
-font-size:.95rem;
+
+.contact {
+    left: 34%;
+    top: 82%;
+    width: 31%;
+    height: 16%;
 }
-footer{
-font-size:.9rem;
-color:#5c6c55;
-margin:16px 0;
+
+a.button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 10px 8px;
+    background: #3c6334;
+    color: white;
+    text-decoration: none;
+    border-radius: 12px;
+    font: bold 1rem Georgia, serif;
+    text-align: center;
+}
+
+a.button:hover {
+    background: #254b28;
+}
+
+a:focus-visible,
+summary:focus-visible {
+    outline: 3px solid #284222;
+    outline-offset: 3px;
+}
+
+section {
+    max-width: 640px;
+    margin: 12px auto;
+    padding: 18px;
+    border: 1px solid #d6d9c6;
+    border-radius: 12px;
+    background: #fffdf8;
+    text-align: left;
+}
+
+section:not(:target) {
+    display: none;
+}
+
+section h2 {
+    margin-top: 0;
+    text-align: center;
+}
+
+section p {
+    line-height: 1.6;
+    white-space: pre-line;
+}
+
+section a.button {
+    margin: 12px 0;
+}
+
+.coloring-area {
+    max-width: 640px;
+    margin: 12px auto;
+    padding: 18px;
+    background: #fffdf8;
+    border: 1px solid #d6d9c6;
+    border-radius: 12px;
+}
+
+.coloring-area:not([open]) {
+    display: none;
+}
+
+.coloring-area summary {
+    cursor: pointer;
+    font-weight: bold;
+    padding: 10px;
+}
+
+.coloring-gallery {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(135px, 1fr));
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.coloring-card {
+    background: #fffdf8;
+    border: 1px solid #d6d9c6;
+    border-radius: 12px;
+    padding: 12px;
+}
+
+.coloring-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid #d6d9c6;
+    border-radius: 6px;
+}
+
+.coloring-card a.button {
+    margin-top: 10px;
+    font-size: .95rem;
+}
+
+footer {
+    padding: 20px;
+    font-size: .9rem;
+    color: #5c6c55;
+}
+
+@media (max-width: 680px) {
+    section,
+    .coloring-area {
+        margin: 12px;
+    }
 }
 </style>
 </head>
 
 <body>
+
 <main id="home">
 
-<img class="hero"
-src="/images/shyneria-logo.jpg"
-alt="Welcome to Shyneria — Open to Find a Kingdom Inside, with mushrooms, acorns and vines">
-
-<nav aria-label="Main navigation">
-
-<!-- OUR STORY BEE -->
-
-<a href="#our-story" class="illustrated" aria-label="Our Story">
-<svg viewBox="0 0 180 150" aria-hidden="true">
-
-<ellipse cx="68" cy="40" rx="23" ry="35"
-transform="rotate(-35 68 40)"
-fill="#d8eff8" stroke="#8ba9b5" stroke-width="2"/>
-
-<ellipse cx="112" cy="40" rx="23" ry="35"
-transform="rotate(35 112 40)"
-fill="#d8eff8" stroke="#8ba9b5" stroke-width="2"/>
-
-<path d="M145 83 L170 97 L145 105Z"
-fill="#302820"/>
-
-<ellipse cx="97" cy="90" rx="64" ry="40"
-fill="#ffd52e" stroke="#302820" stroke-width="3"/>
-
-<path d="M70 54 Q55 90 70 126 L87 129 Q73 90 87 51Z
-M115 52 Q100 90 115 128 L133 122 Q119 90 132 59Z"
-fill="#302820"/>
-
-<circle cx="37" cy="78" r="26"
-fill="#ffd52e" stroke="#302820" stroke-width="2"/>
-
-<path d="M25 56 Q12 30 5 40 M43 53 Q48 29 58 34"
-fill="none" stroke="#302820"
-stroke-width="3" stroke-linecap="round"/>
-
-<circle cx="28" cy="72" r="4" fill="#302820"/>
-<circle cx="45" cy="72" r="4" fill="#302820"/>
-
-<path d="M29 84 Q37 92 45 84"
-fill="none" stroke="#302820" stroke-width="2"/>
-
-<rect x="48" y="87" width="109" height="30"
-rx="10" fill="#302820"/>
-
-<text x="102" y="107" text-anchor="middle"
-fill="white" font-size="16" font-weight="bold"
-font-family="Georgia">OUR STORY</text>
-
-</svg>
-</a>
-
-<!-- OUR MISSION YELLOW DANDELION -->
-
-<a href="#our-mission" class="illustrated" aria-label="Our Mission">
-<svg viewBox="0 0 180 150" aria-hidden="true">
-
-<defs>
-<path id="dandelion-outer"
-d="M90 75 Q79 40 83 10 L90 17 L96 9 Q103 42 90 75Z"
-fill="#ffd52b" stroke="#e5a516" stroke-width="1"/>
-
-<path id="dandelion-inner"
-d="M90 75 Q80 48 85 29 L91 35 L96 28 Q103 53 90 75Z"
-fill="#ffeb55" stroke="#efb92a" stroke-width="1"/>
-</defs>
-
-<use href="#dandelion-outer"/>
-<use href="#dandelion-outer" transform="rotate(11.25 90 75)"/>
-<use href="#dandelion-outer" transform="rotate(22.5 90 75)"/>
-<use href="#dandelion-outer" transform="rotate(33.75 90 75)"/>
-<use href="#dandelion-outer" transform="rotate(45 90 75)"/>
-<use href="#dandelion-outer" transform="rotate(56.25 90 75)"/>
-<use href="#dandelion-outer" transform="rotate(67.5 90 75)"/>
-<use href="#dandelion-outer" transform="rotate(78.75 90 75)"/>
-<use href="#dandelion-outer" transform="rotate(90 90 75)"/>
-<use href="#dandelion-outer" transform="rotate(101.25 90 75)"/>
-<use href="#dandelion-outer" transform="rotate(112.5 90 75)"/>
-<use href="#dandelion-outer" transform="rotate(123.75 90 75)"/>
-<use href="#dandelion-outer" transform="rotate(135 90 75)"/>
-<use href="#dandelion-outer" transform="rotate(146.25 90 75)"/>
-<use href="#dandelion-outer" transform="rotate(157.5 90 75)"/>
-<use href="#dandelion-outer" transform="rotate(168.75 90 75)"/>
-<use href="#dandelion-outer" transform="rotate(180 90 75)"/>
-<use href="#dandelion-outer" transform="rotate(191.25 90 75)"/>
-<use href="#dandelion-outer" transform="rotate(202.5 90 75)"/>
-<use href="#dandelion-outer" transform="rotate(213.75 90 75)"/>
-<use href="#dandelion-outer" transform="rotate(225 90 75)"/>
-<use href="#dandelion-outer" transform="rotate(236.25 90 75)"/>
-<use href="#dandelion-outer" transform="rotate(247.5 90 75)"/>
-<use href="#dandelion-outer" transform="rotate(258.75 90 75)"/>
-<use href="#dandelion-outer" transform="rotate(270 90 75)"/>
-<use href="#dandelion-outer" transform="rotate(281.25 90 75)"/>
-<use href="#dandelion-outer" transform="rotate(292.5 90 75)"/>
-<use href="#dandelion-outer" transform="rotate(303.75 90 75)"/>
-<use href="#dandelion-outer" transform="rotate(315 90 75)"/>
-<use href="#dandelion-outer" transform="rotate(326.25 90 75)"/>
-<use href="#dandelion-outer" transform="rotate(337.5 90 75)"/>
-<use href="#dandelion-outer" transform="rotate(348.75 90 75)"/>
-
-<use href="#dandelion-inner"/>
-<use href="#dandelion-inner" transform="rotate(15 90 75)"/>
-<use href="#dandelion-inner" transform="rotate(30 90 75)"/>
-<use href="#dandelion-inner" transform="rotate(45 90 75)"/>
-<use href="#dandelion-inner" transform="rotate(60 90 75)"/>
-<use href="#dandelion-inner" transform="rotate(75 90 75)"/>
-<use href="#dandelion-inner" transform="rotate(90 90 75)"/>
-<use href="#dandelion-inner" transform="rotate(105 90 75)"/>
-<use href="#dandelion-inner" transform="rotate(120 90 75)"/>
-<use href="#dandelion-inner" transform="rotate(135 90 75)"/>
-<use href="#dandelion-inner" transform="rotate(150 90 75)"/>
-<use href="#dandelion-inner" transform="rotate(165 90 75)"/>
-<use href="#dandelion-inner" transform="rotate(180 90 75)"/>
-<use href="#dandelion-inner" transform="rotate(195 90 75)"/>
-<use href="#dandelion-inner" transform="rotate(210 90 75)"/>
-<use href="#dandelion-inner" transform="rotate(225 90 75)"/>
-<use href="#dandelion-inner" transform="rotate(240 90 75)"/>
-<use href="#dandelion-inner" transform="rotate(255 90 75)"/>
-<use href="#dandelion-inner" transform="rotate(270 90 75)"/>
-<use href="#dandelion-inner" transform="rotate(285 90 75)"/>
-<use href="#dandelion-inner" transform="rotate(300 90 75)"/>
-<use href="#dandelion-inner" transform="rotate(315 90 75)"/>
-<use href="#dandelion-inner" transform="rotate(330 90 75)"/>
-<use href="#dandelion-inner" transform="rotate(345 90 75)"/>
-
-<ellipse cx="90" cy="75" rx="56" ry="25" fill="#f8c51e"/>
-
-<text x="90" y="70" text-anchor="middle"
-fill="#47330b" font-size="17" font-weight="bold"
-font-family="Georgia">OUR</text>
-
-<text x="90" y="89" text-anchor="middle"
-fill="#47330b" font-size="17" font-weight="bold"
-font-family="Georgia">MISSION</text>
-
-</svg>
-</a>
-
-<!-- PURPLE CARNATION BULLETIN -->
-
-<a href="bulletin.html" class="illustrated single" aria-label="Bulletin">
-<svg viewBox="0 0 160 140" aria-hidden="true">
-
-<defs>
-<path id="carnation-outer"
-d="M80 70 C60 52 53 29 65 17 Q69 7 76 15 Q83 3 89 15 Q100 7 104 21 C113 40 97 59 80 70Z"
-fill="#a21eea" stroke="#7613b5" stroke-width="1.2"/>
-
-<path id="carnation-inner"
-d="M80 70 Q55 50 64 33 Q68 25 76 32 Q84 22 91 33 Q105 27 101 43 Q99 59 80 70Z"
-fill="#c340f5" stroke="#9416d2" stroke-width="1.3"/>
-</defs>
-
-<use href="#carnation-outer"/>
-<use href="#carnation-outer" transform="rotate(22.5 80 70)"/>
-<use href="#carnation-outer" transform="rotate(45 80 70)"/>
-<use href="#carnation-outer" transform="rotate(67.5 80 70)"/>
-<use href="#carnation-outer" transform="rotate(90 80 70)"/>
-<use href="#carnation-outer" transform="rotate(112.5 80 70)"/>
-<use href="#carnation-outer" transform="rotate(135 80 70)"/>
-<use href="#carnation-outer" transform="rotate(157.5 80 70)"/>
-<use href="#carnation-outer" transform="rotate(180 80 70)"/>
-<use href="#carnation-outer" transform="rotate(202.5 80 70)"/>
-<use href="#carnation-outer" transform="rotate(225 80 70)"/>
-<use href="#carnation-outer" transform="rotate(247.5 80 70)"/>
-<use href="#carnation-outer" transform="rotate(270 80 70)"/>
-<use href="#carnation-outer" transform="rotate(292.5 80 70)"/>
-<use href="#carnation-outer" transform="rotate(315 80 70)"/>
-<use href="#carnation-outer" transform="rotate(337.5 80 70)"/>
-
-<use href="#carnation-inner"/>
-<use href="#carnation-inner" transform="rotate(32.73 80 70)"/>
-<use href="#carnation-inner" transform="rotate(65.45 80 70)"/>
-<use href="#carnation-inner" transform="rotate(98.18 80 70)"/>
-<use href="#carnation-inner" transform="rotate(130.91 80 70)"/>
-<use href="#carnation-inner" transform="rotate(163.64 80 70)"/>
-<use href="#carnation-inner" transform="rotate(196.36 80 70)"/>
-<use href="#carnation-inner" transform="rotate(229.09 80 70)"/>
-<use href="#carnation-inner" transform="rotate(261.82 80 70)"/>
-<use href="#carnation-inner" transform="rotate(294.55 80 70)"/>
-<use href="#carnation-inner" transform="rotate(327.27 80 70)"/>
-
-<ellipse cx="80" cy="70" rx="49" ry="24" fill="#8d13ca"/>
-
-<text x="80" y="76" text-anchor="middle"
-font-family="Georgia,serif" font-weight="bold"
-font-size="17" fill="white">BULLETIN</text>
-
-</svg>
-</a>
-
-<!-- MEET NANA JULES RED HEART -->
-
-<a href="founder.html" class="illustrated" aria-label="Meet Nana Jules">
-<svg viewBox="0 0 180 160" aria-hidden="true">
-
-<path d="M90 146 C75 133 7 88 7 46 C7 5 60 -4 90 33 C120 -4 173 5 173 46 C173 88 105 133 90 146Z"
-fill="#d52e4d" stroke="#97172f" stroke-width="3"/>
-
-<path d="M24 45 Q26 20 50 20"
-fill="none" stroke="#ff9ca9"
-stroke-width="7" stroke-linecap="round"/>
-
-<text x="90" y="68" fill="white"
-text-anchor="middle" font-size="19"
-font-weight="bold" font-family="Georgia">MEET</text>
-
-<text x="90" y="90" fill="white"
-text-anchor="middle" font-size="18"
-font-weight="bold" font-family="Georgia">NANA JULES</text>
-
-</svg>
-</a>
-
-<!-- MEET OUR AI COLLABORATORS BLUE STAR -->
-
-<a href="collaborators.html" class="illustrated" aria-label="Meet Our AI Collaborators">
-<svg viewBox="0 0 180 160" aria-hidden="true">
-
-<path d="M90 4 L113 49 L170 57 L130 96 L140 151 L90 124 L40 151 L50 96 L10 57 L67 49Z"
-fill="#1689ff" stroke="#0757bc"
-stroke-width="3" stroke-linejoin="round"/>
-
-<path d="M90 4 L90 72 L67 49Z
-M170 57 L90 72 L113 49Z
-M140 151 L90 72 L130 96Z
-M40 151 L90 72 L90 124Z
-M10 57 L90 72 L50 96Z"
-fill="#5cbcff"/>
-
-<rect x="26" y="56" width="128" height="53"
-rx="9" fill="#075ebf"/>
-
-<g fill="white" font-family="Georgia"
-font-weight="bold" text-anchor="middle">
-
-<text x="90" y="72" font-size="14">MEET OUR</text>
-<text x="90" y="88" font-size="16">AI</text>
-<text x="90" y="102" font-size="11.5">COLLABORATORS</text>
-
-</g>
-
-</svg>
-</a>
-
-<!-- LIBRARY BOOKS -->
-
-<a href="library.html" class="illustrated" aria-label="Library">
-<svg viewBox="0 0 180 160" aria-hidden="true">
-
-<g transform="rotate(-12 45 135)">
-<rect x="20" y="22" width="34" height="115" rx="4"
-fill="#923c30" stroke="#592c20" stroke-width="2"/>
-<path d="M23 36 H51 M23 43 H51 M23 119 H51 M23 126 H51"
-stroke="#e8c16d" stroke-width="3"/>
-</g>
-
-<rect x="56" y="14" width="34" height="123" rx="4"
-fill="#385b35" stroke="#203d20" stroke-width="2"/>
-
-<path d="M60 27 H86 M60 35 H86 M60 119 H86 M60 126 H86"
-stroke="#d9b66a" stroke-width="3"/>
-
-<rect x="92" y="32" width="30" height="105" rx="4"
-fill="#315b85" stroke="#203d60" stroke-width="2"/>
-
-<path d="M96 44 H118 M96 51 H118 M96 120 H118"
-stroke="#e6c475" stroke-width="3"/>
-
-<g transform="rotate(12 133 137)">
-<rect x="124" y="23" width="30" height="114" rx="4"
-fill="#86518d" stroke="#55305c" stroke-width="2"/>
-<path d="M128 36 H150 M128 43 H150 M128 119 H150"
-stroke="#e6c475" stroke-width="3"/>
-</g>
-
-<rect x="12" y="70" width="156" height="38" rx="5"
-fill="#523821" stroke="#d9b66a" stroke-width="3"/>
-
-<text x="90" y="95" text-anchor="middle"
-font-size="23" font-weight="bold"
-font-family="Georgia" fill="#fff6df">LIBRARY</text>
-
-<rect x="7" y="137" width="166" height="9" rx="3" fill="#775035"/>
-
-</svg>
-</a>
-
-<!-- PUBLISHED WORKS BOOKSTORE -->
-
-<a href="published.html" class="illustrated" aria-label="Published Works">
-<svg viewBox="0 0 180 160" aria-hidden="true">
-
-<rect x="17" y="25" width="146" height="125" rx="3"
-fill="#e7d4ab" stroke="#765237" stroke-width="2"/>
-
-<path d="M8 25 L90 5 L172 25Z"
-fill="#654333" stroke="#4d3327" stroke-width="2"/>
-
-<rect x="19" y="29" width="142" height="29" rx="3"
-fill="#365b35" stroke="#c6a05d" stroke-width="2"/>
-
-<text x="90" y="48" font-size="13" font-weight="bold"
-font-family="Georgia" fill="#fff7e2"
-text-anchor="middle">PUBLISHED WORKS</text>
-
-<path d="M17 61 H163 L174 79 H6Z"
-fill="#fff5dc" stroke="#86533b" stroke-width="1.5"/>
-
-<path d="M17 61 H35.25 L27 79 H6Z" fill="#a6343b"/>
-<path d="M53.5 61 H71.75 L69 79 H48Z" fill="#a6343b"/>
-<path d="M90 61 H108.25 L111 79 H90Z" fill="#a6343b"/>
-<path d="M126.5 61 H144.75 L153 79 H132Z" fill="#a6343b"/>
-
-<defs>
-<g id="bookstore-window">
-
-<rect x="0" y="0" width="44" height="45" rx="2"
-fill="#e9e1c5" stroke="#60412b" stroke-width="3"/>
-
-<rect x="4" y="12" width="5" height="29" fill="#923c30"/>
-<rect x="10" y="16" width="5" height="25" fill="#385b35"/>
-<rect x="16" y="20" width="5" height="21" fill="#315b85"/>
-<rect x="22" y="12" width="5" height="29" fill="#86518d"/>
-<rect x="28" y="16" width="5" height="25" fill="#bb8539"/>
-<rect x="34" y="20" width="5" height="21" fill="#684832"/>
-
-<path d="M0 23 H44" stroke="#60412b" stroke-width="2"/>
-
-</g>
-</defs>
-
-<use href="#bookstore-window" x="25" y="86"/>
-<use href="#bookstore-window" x="111" y="86"/>
-
-<rect x="76" y="86" width="28" height="64" rx="3"
-fill="#41603c" stroke="#60412b" stroke-width="2"/>
-
-<rect x="81" y="91" width="18" height="29" rx="2" fill="#c4d6ce"/>
-
-<circle cx="98" cy="132" r="2.5" fill="#e7bd62"/>
-
-<rect x="10" y="149" width="160" height="6" rx="2" fill="#775035"/>
-
-</svg>
-</a>
-
-<!-- RED ROSE FREE COLORING PAGES -->
-
-<a href="#free-coloring" class="illustrated single" aria-label="Free Coloring Pages">
-<svg viewBox="0 0 160 140" aria-hidden="true">
-
-<defs>
-<path id="rose-outer"
-d="M80 70 C20 68 15 29 43 15 C75 -1 108 18 105 42 Q103 65 80 70Z"
-fill="#c51f40" stroke="#86102c" stroke-width="2"/>
-
-<path id="rose-inner"
-d="M80 70 C40 75 29 40 55 28 Q87 12 105 42 Q111 62 80 70Z"
-fill="#eb4261" stroke="#a51335" stroke-width="2"/>
-</defs>
-
-<use href="#rose-outer"/>
-<use href="#rose-outer" transform="rotate(51.43 80 70)"/>
-<use href="#rose-outer" transform="rotate(102.86 80 70)"/>
-<use href="#rose-outer" transform="rotate(154.29 80 70)"/>
-<use href="#rose-outer" transform="rotate(205.71 80 70)"/>
-<use href="#rose-outer" transform="rotate(257.14 80 70)"/>
-<use href="#rose-outer" transform="rotate(308.57 80 70)"/>
-
-<use href="#rose-inner" transform="rotate(25 80 70)"/>
-<use href="#rose-inner" transform="rotate(85 80 70)"/>
-<use href="#rose-inner" transform="rotate(145 80 70)"/>
-<use href="#rose-inner" transform="rotate(205 80 70)"/>
-<use href="#rose-inner" transform="rotate(265 80 70)"/>
-<use href="#rose-inner" transform="rotate(325 80 70)"/>
-
-<ellipse cx="80" cy="70" rx="46" ry="34" fill="#b71b39"/>
-
-<g fill="white" font-family="Georgia" font-size="14"
-font-weight="bold" text-anchor="middle">
-
-<text x="80" y="57">FREE</text>
-<text x="80" y="73">COLORING</text>
-<text x="80" y="89">PAGES</text>
-
-</g>
-
-</svg>
-</a>
-
-<!-- BIG TOP IDEAS CIRCUS TENT -->
-
-<a href="big-top-ideas.html" class="illustrated" aria-label="Big Top Ideas">
-<svg viewBox="0 0 180 155" aria-hidden="true">
-
-<path d="M90 5 V40" stroke="#79532e" stroke-width="3"/>
-<path d="M91 6 L128 12 L91 24Z" fill="#d82c36"/>
-
-<path d="M25 76 H155 V143 H25Z"
-fill="#fff2d8" stroke="#92342d" stroke-width="2"/>
-
-<rect x="25" y="76" width="21" height="67" fill="#c92836"/>
-<rect x="69" y="76" width="21" height="67" fill="#c92836"/>
-<rect x="113" y="76" width="21" height="67" fill="#c92836"/>
-
-<path d="M90 31 Q62 60 9 83 H171 Q119 60 90 31Z"
-fill="#fff3da" stroke="#92342d" stroke-width="2"/>
-
-<path d="M90 31 Q63 61 9 83 H42 Q75 60 90 31Z
-M90 31 L74 83 H106Z
-M90 31 Q119 60 171 83 H138 Q105 60 90 31Z"
-fill="#d22c3b"/>
-
-<path d="M68 143 V116 Q90 99 112 116 V143Z" fill="#79232b"/>
-
-<rect x="20" y="80" width="140" height="31" rx="5"
-fill="#8e202c" stroke="#d7a04c" stroke-width="2"/>
-
-<text x="90" y="100" text-anchor="middle"
-font-size="15" font-weight="bold"
-font-family="Georgia" fill="#fff9e9">BIG TOP IDEAS</text>
-
-</svg>
-</a>
-
-<!-- VINTAGE KITCHEN STOVE -->
-
-<a href="recipes.html" class="illustrated" aria-label="Kitchen Experiments">
-<svg viewBox="0 0 180 155" aria-hidden="true">
-
-<rect x="27" y="14" width="126" height="42" rx="12"
-fill="#f2e7c8" stroke="#5d6657" stroke-width="2"/>
-
-<circle cx="90" cy="32" r="10"
-fill="#fffdf4" stroke="#777c6c" stroke-width="2"/>
-
-<path d="M90 25 V32 L95 35"
-fill="none" stroke="#555b4e" stroke-width="1.5"/>
-
-<rect x="18" y="49" width="144" height="92" rx="9"
-fill="#f2e7c8" stroke="#5d6657" stroke-width="2"/>
-
-<path d="M18 65 H162" stroke="#92988a" stroke-width="3"/>
-
-<g fill="#555e53" stroke="#aeb2a6">
-
-<circle cx="39" cy="58" r="6"/>
-<circle cx="65" cy="58" r="6"/>
-<circle cx="115" cy="58" r="6"/>
-<circle cx="141" cy="58" r="6"/>
-
-</g>
-
-<rect x="29" y="76" width="122" height="52" rx="7"
-fill="#435c49" stroke="#8c9583" stroke-width="3"/>
-
-<path d="M45 72 H135" stroke="#666c62"
-stroke-width="5" stroke-linecap="round"/>
-
-<text x="90" y="96" text-anchor="middle"
-font-size="15" font-weight="bold"
-font-family="Georgia" fill="#fff9e9">KITCHEN</text>
-
-<text x="90" y="113" text-anchor="middle"
-font-size="12" font-weight="bold"
-font-family="Georgia" fill="#fff9e9">EXPERIMENTS</text>
-
-<rect x="28" y="140" width="13" height="10" rx="2" fill="#555e53"/>
-<rect x="139" y="140" width="13" height="10" rx="2" fill="#555e53"/>
-
-</svg>
-</a>
-
-<!-- WHITE DAISY CONTACT US -->
-
-<a href="#contact-us" class="illustrated single" aria-label="Contact Us">
-<svg viewBox="0 0 160 140" aria-hidden="true">
-
-<defs>
-<ellipse id="daisy-petal"
-cx="80" cy="32" rx="13" ry="28"
-fill="white" stroke="#c7c7bb" stroke-width="1.4"/>
-</defs>
-
-<use href="#daisy-petal"/>
-<use href="#daisy-petal" transform="rotate(30 80 70)"/>
-<use href="#daisy-petal" transform="rotate(60 80 70)"/>
-<use href="#daisy-petal" transform="rotate(90 80 70)"/>
-<use href="#daisy-petal" transform="rotate(120 80 70)"/>
-<use href="#daisy-petal" transform="rotate(150 80 70)"/>
-<use href="#daisy-petal" transform="rotate(180 80 70)"/>
-<use href="#daisy-petal" transform="rotate(210 80 70)"/>
-<use href="#daisy-petal" transform="rotate(240 80 70)"/>
-<use href="#daisy-petal" transform="rotate(270 80 70)"/>
-<use href="#daisy-petal" transform="rotate(300 80 70)"/>
-<use href="#daisy-petal" transform="rotate(330 80 70)"/>
-
-<circle cx="80" cy="70" r="35"
-fill="#ffda32" stroke="#d6a51a" stroke-width="2"/>
-
-<text x="80" y="66" fill="#49380b"
-font-family="Georgia" font-weight="bold"
-font-size="13" text-anchor="middle">CONTACT</text>
-
-<text x="80" y="82" fill="#49380b"
-font-family="Georgia" font-weight="bold"
-font-size="14" text-anchor="middle">US</text>
-
-</svg>
-</a>
+<nav class="kingdom" aria-label="Main navigation">
+
+<img
+src="/images/Shyneria%E2%80%99s%20Enchanted%20Kingdom%20Poster.png"
+alt="Welcome to Shyneria. Open to find a kingdom inside."
+width="1024"
+height="1536">
+
+<a class="portal story"
+href="#our-story"
+aria-label="Our Story"
+title="Our Story"></a>
+
+<a class="portal mission"
+href="#our-mission"
+aria-label="Our Mission"
+title="Our Mission"></a>
+
+<a class="portal bulletin"
+href="bulletin.html"
+aria-label="Bulletin"
+title="Bulletin"></a>
+
+<a class="portal founder"
+href="founder.html"
+aria-label="Meet Nana Jules"
+title="Meet Nana Jules"></a>
+
+<a class="portal collaborators"
+href="collaborators.html"
+aria-label="Meet Our AI Collaborators"
+title="Meet Our AI Collaborators"></a>
+
+<a class="portal library"
+href="library.html"
+aria-label="Library"
+title="Library"></a>
+
+<a class="portal published"
+href="published.html"
+aria-label="Published Works"
+title="Published Works"></a>
+
+<a class="portal coloring"
+href="#free-coloring"
+aria-label="Free Coloring Pages"
+title="Free Coloring Pages"></a>
+
+<a class="portal bigtop"
+href="big-top-ideas.html"
+aria-label="Big Top Ideas"
+title="Big Top Ideas"></a>
+
+<a class="portal kitchen"
+href="recipes.html"
+aria-label="Kitchen Experiments"
+title="Kitchen Experiments"></a>
+
+<a class="portal contact"
+href="#contact-us"
+aria-label="Contact Us"
+title="Contact Us"></a>
 
 </nav>
 
@@ -695,7 +356,7 @@ font-size="14" text-anchor="middle">US</text>
 
 </details>
 
-<!-- OUR STORY CONTENT -->
+<!-- OUR STORY -->
 
 <section id="our-story">
 <h2>Our Story</h2>
@@ -703,7 +364,7 @@ font-size="14" text-anchor="middle">US</text>
 <a class="button" href="#home">Return to Shyneria</a>
 </section>
 
-<!-- OUR MISSION CONTENT -->
+<!-- OUR MISSION -->
 
 <section id="our-mission">
 <h2>Our Mission</h2>
@@ -711,7 +372,7 @@ font-size="14" text-anchor="middle">US</text>
 <a class="button" href="#home">Return to Shyneria</a>
 </section>
 
-<!-- CONTACT US CONTENT -->
+<!-- CONTACT US -->
 
 <section id="contact-us">
 <h2>Contact Us</h2>
@@ -719,43 +380,55 @@ font-size="14" text-anchor="middle">US</text>
 <a class="button" href="#home">Return to Shyneria</a>
 </section>
 
-<footer>Shyneria Restoration Church</footer>
+<footer>
+Shyneria Restoration Church
+</footer>
 
 </main>
 
 <script>
 
 fetch("/content/home.json")
-.then(r=>{
-if(!r.ok)throw Error();
-return r.json();
+.then(response => {
+    if (!response.ok) {
+        throw new Error("Unable to load content");
+    }
+    return response.json();
 })
-.then(data=>{
-for(const key of ["our-story","our-mission","contact-us"]){
-const section=document.getElementById(key);
-if(section&&typeof data[key]==="string"){
-section.querySelector("p").textContent=data[key];
-}
-}
+.then(data => {
+    for (const key of [
+        "our-story",
+        "our-mission",
+        "contact-us"
+    ]) {
+        const section = document.getElementById(key);
+
+        if (section && typeof data[key] === "string") {
+            section.querySelector("p").textContent = data[key];
+        }
+    }
 })
-.catch(()=>{});
+.catch(error => {
+    console.error(error);
+});
 
-const coloring=document.getElementById("free-coloring");
+const coloring = document.getElementById("free-coloring");
 
-function syncColoring(){
-coloring.open=location.hash==="#free-coloring";
-if(coloring.open){
-coloring.scrollIntoView();
-}
+function syncColoring() {
+    coloring.open = location.hash === "#free-coloring";
+
+    if (coloring.open) {
+        coloring.scrollIntoView();
+    }
 }
 
 document.querySelector('a[href="#free-coloring"]')
-.addEventListener("click",()=>{
-coloring.open=true;
-coloring.scrollIntoView();
+.addEventListener("click", () => {
+    coloring.open = true;
+    coloring.scrollIntoView();
 });
 
-window.addEventListener("hashchange",syncColoring);
+window.addEventListener("hashchange", syncColoring);
 
 syncColoring();
 
