@@ -211,12 +211,14 @@ section a.button {
     padding: 12px;
 }
 
-.coloring-card img {
+.coloring-card img,
+.coloring-card canvas {
     display: block;
     width: 100%;
     height: auto;
     border: 1px solid #d6d9c6;
     border-radius: 6px;
+    background: white;
 }
 
 .coloring-card a.button {
@@ -349,17 +351,23 @@ title="Contact Us"></a>
 </div>
 
 <div class="coloring-card">
-<a class="button" href="ColoringPage5.pdf" target="_blank" rel="noopener">VIEW PAGE 5</a>
+<a href="ColoringPage5.pdf" target="_blank" rel="noopener" aria-label="Free Coloring Page 5">
+<canvas id="preview5" role="img" aria-label="Free Coloring Page 5"></canvas>
+</a>
 <a class="button" href="ColoringPage5.pdf" download>DOWNLOAD PAGE 5</a>
 </div>
 
 <div class="coloring-card">
-<a class="button" href="ColoringPage6.pdf" target="_blank" rel="noopener">VIEW PAGE 6</a>
+<a href="ColoringPage6.pdf" target="_blank" rel="noopener" aria-label="Free Coloring Page 6">
+<canvas id="preview6" role="img" aria-label="Free Coloring Page 6"></canvas>
+</a>
 <a class="button" href="ColoringPage6.pdf" download>DOWNLOAD PAGE 6</a>
 </div>
 
 <div class="coloring-card">
-<a class="button" href="ColoringPage7.pdf" target="_blank" rel="noopener">VIEW PAGE 7</a>
+<a href="ColoringPage7.pdf" target="_blank" rel="noopener" aria-label="Free Coloring Page 7">
+<canvas id="preview7" role="img" aria-label="Free Coloring Page 7"></canvas>
+</a>
 <a class="button" href="ColoringPage7.pdf" download>DOWNLOAD PAGE 7</a>
 </div>
 
@@ -446,6 +454,70 @@ document.querySelector('a[href="#free-coloring"]')
 window.addEventListener("hashchange", syncColoring);
 
 syncColoring();
+
+</script>
+
+<script type="module">
+
+async function loadColoringPreviews() {
+    try {
+        const pdfjsLib = await import(
+            "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.10.38/pdf.min.mjs"
+        );
+
+        pdfjsLib.GlobalWorkerOptions.workerSrc =
+            "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.10.38/pdf.worker.min.mjs";
+
+        async function renderPreview(file, canvasId) {
+            const canvas = document.getElementById(canvasId);
+
+            try {
+                const pdf = await pdfjsLib.getDocument({
+                    url: file,
+                    isEvalSupported: false
+                }).promise;
+
+                const page = await pdf.getPage(1);
+                const original = page.getViewport({ scale: 1 });
+
+                const viewport = page.getViewport({
+                    scale: 600 / original.width
+                });
+
+                canvas.width = Math.ceil(viewport.width);
+                canvas.height = Math.ceil(viewport.height);
+
+                await page.render({
+                    canvasContext: canvas.getContext("2d"),
+                    viewport: viewport
+                }).promise;
+
+            } catch (error) {
+                showPreviewFallback(canvas);
+                console.error(error);
+            }
+        }
+
+        await Promise.all([
+            renderPreview("ColoringPage5.pdf", "preview5"),
+            renderPreview("ColoringPage6.pdf", "preview6"),
+            renderPreview("ColoringPage7.pdf", "preview7")
+        ]);
+
+    } catch (error) {
+        document.querySelectorAll(".coloring-card canvas")
+            .forEach(showPreviewFallback);
+        console.error(error);
+    }
+}
+
+function showPreviewFallback(canvas) {
+    const message = document.createElement("p");
+    message.textContent = "Open coloring page";
+    canvas.replaceWith(message);
+}
+
+loadColoringPreviews();
 
 </script>
 
