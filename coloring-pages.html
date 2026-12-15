@@ -36,17 +36,26 @@ p {
 
 .coloring-gallery {
     display: grid;
-    grid-template-columns:
-        repeat(auto-fit, minmax(135px, 1fr));
-    gap: 8px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
     margin: 20px 0;
 }
 
 .coloring-card {
+    display: flex;
+    flex-direction: column;
     background: #fffdf8;
     border: 1px solid #d6d9c6;
     border-radius: 12px;
-    padding: 12px;
+    padding: 14px;
+}
+
+.coloring-card > a:first-child {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    min-width: 0;
 }
 
 .coloring-card img,
@@ -70,15 +79,28 @@ p {
 }
 
 .coloring-card .button {
-    display: block;
-    margin: 10px 0 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 60px;
+    margin: 12px 0 0;
     padding: 10px 8px;
     font-size: .95rem;
+}
+
+.page-eight-start {
+    grid-column-start: 1;
 }
 
 a:focus-visible {
     outline: 3px solid #284222;
     outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+    .coloring-gallery {
+        grid-template-columns: 1fr;
+    }
 }
 </style>
 </head>
@@ -159,7 +181,7 @@ a:focus-visible {
 
 <!-- COLORING PAGE 8 COLORED -->
 
-<div class="coloring-card">
+<div class="coloring-card page-eight-start">
 <a href="Coloring%20Page%208%20Colored.pdf" target="_blank" rel="noopener">
 <canvas data-pdf="Coloring%20Page%208%20Colored.pdf" role="img" aria-label="Coloring Page 8 Colored"></canvas>
 </a>
