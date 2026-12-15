@@ -1,0 +1,261 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shyneria's Free Coloring Pages</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #fcf8ef;
+    color: #284222;
+    text-align: center;
+    padding: 25px;
+    margin: 0;
+}
+
+main {
+    max-width: 850px;
+    margin: auto;
+}
+
+h1 {
+    color: #284222;
+}
+
+p {
+    font-size: 19px;
+    line-height: 1.7;
+}
+
+.coloring-gallery {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(135px, 1fr));
+    gap: 8px;
+    margin: 20px 0;
+}
+
+.coloring-card {
+    background: #fffdf8;
+    border: 1px solid #d6d9c6;
+    border-radius: 12px;
+    padding: 12px;
+}
+
+.coloring-card img,
+.coloring-card canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid #d6d9c6;
+    border-radius: 6px;
+    background: white;
+}
+
+.button {
+    display: inline-block;
+    background: #284222;
+    color: white;
+    padding: 14px 24px;
+    border-radius: 10px;
+    text-decoration: none;
+    margin: 10px;
+}
+
+.coloring-card .button {
+    display: block;
+    margin: 10px 0 0;
+    padding: 10px 8px;
+    font-size: .95rem;
+}
+
+a:focus-visible {
+    outline: 3px solid #284222;
+    outline-offset: 3px;
+}
+</style>
+</head>
+
+<body>
+<main>
+
+<h1>Free Coloring Pages</h1>
+
+<p><strong>GET YOUR FREE COLORING PAGE TODAY!</strong></p>
+
+<p>Choose your favorite coloring page, download it, print it, and let your imagination bring it to life! Check back for new coloring adventures.</p>
+
+<div class="coloring-gallery">
+
+<!-- COLORING PAGE 1 -->
+
+<div class="coloring-card">
+<a href="ColoringPage1.png" target="_blank" rel="noopener">
+<img src="ColoringPage1.png" alt="Free Coloring Page 1" loading="lazy">
+</a>
+<a class="button" href="ColoringPage1.png" download>DOWNLOAD PAGE 1</a>
+</div>
+
+<!-- COLORING PAGE 2 -->
+
+<div class="coloring-card">
+<a href="ColoringPage2.png" target="_blank" rel="noopener">
+<img src="ColoringPage2.png" alt="Free Coloring Page 2" loading="lazy">
+</a>
+<a class="button" href="ColoringPage2.png" download>DOWNLOAD PAGE 2</a>
+</div>
+
+<!-- COLORING PAGE 3 -->
+
+<div class="coloring-card">
+<a href="ColoringPage3.png" target="_blank" rel="noopener">
+<img src="ColoringPage3.png" alt="Free Coloring Page 3" loading="lazy">
+</a>
+<a class="button" href="ColoringPage3.png" download>DOWNLOAD PAGE 3</a>
+</div>
+
+<!-- COLORING PAGE 4 -->
+
+<div class="coloring-card">
+<a href="ColoringPage4.png" target="_blank" rel="noopener">
+<img src="ColoringPage4.png" alt="Free Coloring Page 4" loading="lazy">
+</a>
+<a class="button" href="ColoringPage4.png" download>DOWNLOAD PAGE 4</a>
+</div>
+
+<!-- COLORING PAGE 5 -->
+
+<div class="coloring-card">
+<a href="ColoringPage5.pdf" target="_blank" rel="noopener">
+<canvas data-pdf="ColoringPage5.pdf" role="img" aria-label="Free Coloring Page 5"></canvas>
+</a>
+<a class="button" href="ColoringPage5.pdf" download>DOWNLOAD PAGE 5</a>
+</div>
+
+<!-- COLORING PAGE 6 -->
+
+<div class="coloring-card">
+<a href="ColoringPage6.pdf" target="_blank" rel="noopener">
+<canvas data-pdf="ColoringPage6.pdf" role="img" aria-label="Free Coloring Page 6"></canvas>
+</a>
+<a class="button" href="ColoringPage6.pdf" download>DOWNLOAD PAGE 6</a>
+</div>
+
+<!-- COLORING PAGE 7 -->
+
+<div class="coloring-card">
+<a href="ColoringPage7.pdf" target="_blank" rel="noopener">
+<canvas data-pdf="ColoringPage7.pdf" role="img" aria-label="Free Coloring Page 7"></canvas>
+</a>
+<a class="button" href="ColoringPage7.pdf" download>DOWNLOAD PAGE 7</a>
+</div>
+
+<!-- COLORING PAGE 8 COLORED -->
+
+<div class="coloring-card">
+<a href="Coloring%20Page%208%20Colored.pdf" target="_blank" rel="noopener">
+<canvas data-pdf="Coloring%20Page%208%20Colored.pdf" role="img" aria-label="Coloring Page 8 Colored"></canvas>
+</a>
+<a class="button" href="Coloring%20Page%208%20Colored.pdf" download>DOWNLOAD PAGE 8 COLORED</a>
+</div>
+
+<!-- COLORING PAGE 8A -->
+
+<div class="coloring-card">
+<a href="Coloring%20Page%208A.pdf" target="_blank" rel="noopener">
+<canvas data-pdf="Coloring%20Page%208A.pdf" role="img" aria-label="Free Coloring Page 8A"></canvas>
+</a>
+<a class="button" href="Coloring%20Page%208A.pdf" download>DOWNLOAD PAGE 8A</a>
+</div>
+
+<!-- COLORING PAGE 8B -->
+
+<div class="coloring-card">
+<a href="Coloring%20Page%208B.pdf" target="_blank" rel="noopener">
+<canvas data-pdf="Coloring%20Page%208B.pdf" role="img" aria-label="Free Coloring Page 8B"></canvas>
+</a>
+<a class="button" href="Coloring%20Page%208B.pdf" download>DOWNLOAD PAGE 8B</a>
+</div>
+
+<!-- ADD FUTURE COLORING PAGES HERE -->
+
+</div>
+
+<p>Always free. Happy coloring!</p>
+
+<a class="button" href="index.html">
+Return to Shyneria
+</a>
+
+</main>
+
+<script type="module">
+
+function showPreviewFallback(canvas) {
+    const message = document.createElement("p");
+    message.textContent = "Open coloring page";
+    canvas.replaceWith(message);
+}
+
+async function loadColoringPreviews() {
+    const canvases = document.querySelectorAll("canvas[data-pdf]");
+
+    try {
+        const pdfjsLib = await import(
+            "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.10.38/pdf.min.mjs"
+        );
+
+        pdfjsLib.GlobalWorkerOptions.workerSrc =
+            "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.10.38/pdf.worker.min.mjs";
+
+        async function renderPreview(canvas) {
+            try {
+                const pdf = await pdfjsLib.getDocument({
+                    url: canvas.dataset.pdf,
+                    isEvalSupported: false
+                }).promise;
+
+                const page = await pdf.getPage(1);
+                const original = page.getViewport({ scale: 1 });
+
+                const viewport = page.getViewport({
+                    scale: 600 / original.width
+                });
+
+                canvas.width = Math.ceil(viewport.width);
+                canvas.height = Math.ceil(viewport.height);
+
+                await page.render({
+                    canvasContext: canvas.getContext("2d"),
+                    viewport: viewport
+                }).promise;
+
+            } catch (error) {
+                showPreviewFallback(canvas);
+                console.error(error);
+            }
+        }
+
+        await Promise.all(
+            Array.from(canvases, renderPreview)
+        );
+
+    } catch (error) {
+        canvases.forEach(showPreviewFallback);
+        console.error(error);
+    }
+}
+
+loadColoringPreviews();
+
+</script>
+
+</body>
+</html>
