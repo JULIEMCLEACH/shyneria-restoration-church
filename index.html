@@ -143,8 +143,7 @@ a.button:hover {
     background: #254b28;
 }
 
-a:focus-visible,
-summary:focus-visible {
+a:focus-visible {
     outline: 3px solid #284222;
     outline-offset: 3px;
 }
@@ -173,57 +172,17 @@ section p {
     white-space: pre-line;
 }
 
+section ul {
+    padding-left: 24px;
+    line-height: 1.6;
+}
+
+section li {
+    margin-bottom: 10px;
+}
+
 section a.button {
     margin: 12px 0;
-}
-
-.coloring-area {
-    max-width: 640px;
-    margin: 12px auto;
-    padding: 18px;
-    background: #fffdf8;
-    border: 1px solid #d6d9c6;
-    border-radius: 12px;
-}
-
-.coloring-area:not([open]) {
-    display: none;
-}
-
-.coloring-area summary {
-    cursor: pointer;
-    font-weight: bold;
-    padding: 10px;
-}
-
-.coloring-gallery {
-    display: grid;
-    grid-template-columns:
-        repeat(auto-fit, minmax(135px, 1fr));
-    gap: 8px;
-    margin-top: 20px;
-}
-
-.coloring-card {
-    background: #fffdf8;
-    border: 1px solid #d6d9c6;
-    border-radius: 12px;
-    padding: 12px;
-}
-
-.coloring-card img,
-.coloring-card canvas {
-    display: block;
-    width: 100%;
-    height: auto;
-    border: 1px solid #d6d9c6;
-    border-radius: 6px;
-    background: white;
-}
-
-.coloring-card a.button {
-    margin-top: 10px;
-    font-size: .95rem;
 }
 
 footer {
@@ -233,8 +192,7 @@ footer {
 }
 
 @media (max-width: 680px) {
-    section,
-    .coloring-area {
+    section {
         margin: 12px;
     }
 }
@@ -289,7 +247,7 @@ aria-label="Published Works"
 title="Published Works"></a>
 
 <a class="portal coloring"
-href="#free-coloring"
+href="coloring-pages.html"
 aria-label="Free Coloring Pages"
 title="Free Coloring Pages"></a>
 
@@ -310,80 +268,13 @@ title="Contact Us"></a>
 
 </nav>
 
-<!-- FREE COLORING PAGE GALLERY -->
-
-<details class="coloring-area" id="free-coloring">
-
-<summary>GET YOUR FREE COLORING PAGE TODAY!</summary>
-
-<h2>Free Coloring Pages</h2>
-
-<p>Choose your favorite coloring page, download it, print it, and let your imagination bring it to life! Enjoy all seven and check back for new coloring adventures.</p>
-
-<div class="coloring-gallery">
-
-<div class="coloring-card">
-<a href="ColoringPage1.png" target="_blank" rel="noopener">
-<img src="ColoringPage1.png" alt="Free Coloring Page 1" loading="lazy">
-</a>
-<a class="button" href="ColoringPage1.png" download>DOWNLOAD PAGE 1</a>
-</div>
-
-<div class="coloring-card">
-<a href="ColoringPage2.png" target="_blank" rel="noopener">
-<img src="ColoringPage2.png" alt="Free Coloring Page 2" loading="lazy">
-</a>
-<a class="button" href="ColoringPage2.png" download>DOWNLOAD PAGE 2</a>
-</div>
-
-<div class="coloring-card">
-<a href="ColoringPage3.png" target="_blank" rel="noopener">
-<img src="ColoringPage3.png" alt="Free Coloring Page 3" loading="lazy">
-</a>
-<a class="button" href="ColoringPage3.png" download>DOWNLOAD PAGE 3</a>
-</div>
-
-<div class="coloring-card">
-<a href="ColoringPage4.png" target="_blank" rel="noopener">
-<img src="ColoringPage4.png" alt="Free Coloring Page 4" loading="lazy">
-</a>
-<a class="button" href="ColoringPage4.png" download>DOWNLOAD PAGE 4</a>
-</div>
-
-<div class="coloring-card">
-<a href="ColoringPage5.pdf" target="_blank" rel="noopener" aria-label="Free Coloring Page 5">
-<canvas id="preview5" role="img" aria-label="Free Coloring Page 5"></canvas>
-</a>
-<a class="button" href="ColoringPage5.pdf" download>DOWNLOAD PAGE 5</a>
-</div>
-
-<div class="coloring-card">
-<a href="ColoringPage6.pdf" target="_blank" rel="noopener" aria-label="Free Coloring Page 6">
-<canvas id="preview6" role="img" aria-label="Free Coloring Page 6"></canvas>
-</a>
-<a class="button" href="ColoringPage6.pdf" download>DOWNLOAD PAGE 6</a>
-</div>
-
-<div class="coloring-card">
-<a href="ColoringPage7.pdf" target="_blank" rel="noopener" aria-label="Free Coloring Page 7">
-<canvas id="preview7" role="img" aria-label="Free Coloring Page 7"></canvas>
-</a>
-<a class="button" href="ColoringPage7.pdf" download>DOWNLOAD PAGE 7</a>
-</div>
-
-</div>
-
-<p>Always free. Happy coloring!</p>
-
-<a class="button" href="#home">Return to Shyneria</a>
-
-</details>
-
 <!-- OUR STORY -->
 
 <section id="our-story">
 <h2>Our Story</h2>
+<div class="section-content">
 <p>Our story will appear here.</p>
+</div>
 <a class="button" href="#home">Return to Shyneria</a>
 </section>
 
@@ -391,7 +282,9 @@ title="Contact Us"></a>
 
 <section id="our-mission">
 <h2>Our Mission</h2>
+<div class="section-content">
 <p>Our mission will appear here.</p>
+</div>
 <a class="button" href="#home">Return to Shyneria</a>
 </section>
 
@@ -399,7 +292,9 @@ title="Contact Us"></a>
 
 <section id="contact-us">
 <h2>Contact Us</h2>
+<div class="section-content">
 <p>Contact information will appear here.</p>
+</div>
 <a class="button" href="#home">Return to Shyneria</a>
 </section>
 
@@ -411,11 +306,113 @@ Shyneria Restoration Church
 
 <script>
 
+function appendFormattedText(element, text) {
+    const parts = text.split(/(\*\*[\s\S]+?\*\*)/g);
+
+    for (const part of parts) {
+        if (part.startsWith("**") &&
+            part.endsWith("**") &&
+            part.length > 4) {
+
+            const strong = document.createElement("strong");
+            strong.textContent = part.slice(2, -2);
+            element.appendChild(strong);
+
+        } else {
+            element.appendChild(
+                document.createTextNode(part)
+            );
+        }
+    }
+}
+
+function formatSectionContent(container, text, title) {
+    const lines = text
+        .replace(/\r\n?/g, "\n")
+        .split("\n");
+
+    const fragment = document.createDocumentFragment();
+
+    let paragraph = [];
+    let list = null;
+
+    function flushParagraph() {
+        if (paragraph.length === 0) {
+            return;
+        }
+
+        const p = document.createElement("p");
+
+        appendFormattedText(
+            p,
+            paragraph.join("\n")
+        );
+
+        fragment.appendChild(p);
+        paragraph = [];
+    }
+
+    for (const rawLine of lines) {
+        const line = rawLine.trim();
+
+        if (!line) {
+            flushParagraph();
+            list = null;
+            continue;
+        }
+
+        const heading = line.match(/^#{1,6}\s+(.+)$/);
+
+        if (heading) {
+            flushParagraph();
+            list = null;
+
+            const headingText = heading[1]
+                .replace(/\*\*/g, "")
+                .trim();
+
+            if (headingText.toLowerCase() ===
+                title.toLowerCase()) {
+                continue;
+            }
+
+            const h3 = document.createElement("h3");
+            appendFormattedText(h3, heading[1]);
+            fragment.appendChild(h3);
+            continue;
+        }
+
+        const bullet = line.match(/^[-*+]\s+(.+)$/);
+
+        if (bullet) {
+            flushParagraph();
+
+            if (!list) {
+                list = document.createElement("ul");
+                fragment.appendChild(list);
+            }
+
+            const li = document.createElement("li");
+            appendFormattedText(li, bullet[1]);
+            list.appendChild(li);
+            continue;
+        }
+
+        list = null;
+        paragraph.push(line);
+    }
+
+    flushParagraph();
+
+    container.replaceChildren(fragment);
+}
+
 fetch("/content/home.json")
 .then(response => {
     if (!response.ok) {
         throw new Error("Unable to load content");
     }
+
     return response.json();
 })
 .then(data => {
@@ -427,97 +424,24 @@ fetch("/content/home.json")
         const section = document.getElementById(key);
 
         if (section && typeof data[key] === "string") {
-            section.querySelector("p").textContent = data[key];
+
+            const container =
+                section.querySelector(".section-content");
+
+            const title =
+                section.querySelector("h2").textContent;
+
+            formatSectionContent(
+                container,
+                data[key],
+                title
+            );
         }
     }
 })
 .catch(error => {
     console.error(error);
 });
-
-const coloring = document.getElementById("free-coloring");
-
-function syncColoring() {
-    coloring.open = location.hash === "#free-coloring";
-
-    if (coloring.open) {
-        coloring.scrollIntoView();
-    }
-}
-
-document.querySelector('a[href="#free-coloring"]')
-.addEventListener("click", () => {
-    coloring.open = true;
-    coloring.scrollIntoView();
-});
-
-window.addEventListener("hashchange", syncColoring);
-
-syncColoring();
-
-</script>
-
-<script type="module">
-
-async function loadColoringPreviews() {
-    try {
-        const pdfjsLib = await import(
-            "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.10.38/pdf.min.mjs"
-        );
-
-        pdfjsLib.GlobalWorkerOptions.workerSrc =
-            "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.10.38/pdf.worker.min.mjs";
-
-        async function renderPreview(file, canvasId) {
-            const canvas = document.getElementById(canvasId);
-
-            try {
-                const pdf = await pdfjsLib.getDocument({
-                    url: file,
-                    isEvalSupported: false
-                }).promise;
-
-                const page = await pdf.getPage(1);
-                const original = page.getViewport({ scale: 1 });
-
-                const viewport = page.getViewport({
-                    scale: 600 / original.width
-                });
-
-                canvas.width = Math.ceil(viewport.width);
-                canvas.height = Math.ceil(viewport.height);
-
-                await page.render({
-                    canvasContext: canvas.getContext("2d"),
-                    viewport: viewport
-                }).promise;
-
-            } catch (error) {
-                showPreviewFallback(canvas);
-                console.error(error);
-            }
-        }
-
-        await Promise.all([
-            renderPreview("ColoringPage5.pdf", "preview5"),
-            renderPreview("ColoringPage6.pdf", "preview6"),
-            renderPreview("ColoringPage7.pdf", "preview7")
-        ]);
-
-    } catch (error) {
-        document.querySelectorAll(".coloring-card canvas")
-            .forEach(showPreviewFallback);
-        console.error(error);
-    }
-}
-
-function showPreviewFallback(canvas) {
-    const message = document.createElement("p");
-    message.textContent = "Open coloring page";
-    canvas.replaceWith(message);
-}
-
-loadColoringPreviews();
 
 </script>
 
