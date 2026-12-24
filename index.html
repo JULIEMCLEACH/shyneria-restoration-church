@@ -37,9 +37,9 @@ body {
 .wonder-link {
     position: absolute;
     display: block;
-    left: 0%;
-    top: 7.5%;
-    width: 24%;
+    left: -3.5%;
+    top: 12%;
+    width: 28%;
     z-index: 2;
     text-decoration: none;
     cursor: pointer;
@@ -53,25 +53,34 @@ body {
 
 .wonder-link span {
     position: absolute;
-    top: 71%;
     left: 50%;
+    top: 70%;
     transform: translate(-50%, -50%);
     width: 49%;
-    color: #fff5d5;
-    font-family: Georgia, serif;
-    font-size: clamp(7px, 1vw, 14px);
-    font-size: clamp(6px, 1.55cqw, 14px);
+    font-family: Georgia, "DejaVu Serif", serif;
+    font-size: clamp(6px, 1.86cqw, 16px);
     font-weight: bold;
-    line-height: 1.1;
+    line-height: 1.03;
     text-align: center;
+    white-space: nowrap;
+    color: #321805;
     text-shadow:
-        1px 1px 2px #3c210c,
-        -1px -1px 1px #3c210c;
+        -1px -1px 0 #ffe3a1,
+        -1px 1px 0 #ffe3a1,
+        1px -1px 0 #ffe3a1,
+        1px 1px 0 #ffe3a1;
     pointer-events: none;
 }
 
 .wonder-link:hover {
     filter: brightness(1.08);
+}
+
+@media (max-width: 880px) {
+    .wonder-link {
+        left: -1%;
+        width: 25%;
+    }
 }
 
 .portal {
