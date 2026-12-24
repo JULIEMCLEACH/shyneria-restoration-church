@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Little Wonder to Grow — Shyneria</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 24px 14px;
+    background: #fcf8ef;
+    color: #284222;
+    font-family: Georgia, serif;
+}
+
+main {
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+header img {
+    display: block;
+    width: min(200px, 55vw);
+    height: auto;
+    margin: 0 auto;
+}
+
+h1 {
+    margin: 8px 0 0;
+    font-size: clamp(1.8rem, 4.5vw, 2.5rem);
+}
+
+h2 {
+    margin: 0 0 18px;
+    text-align: center;
+    font-size: clamp(1.45rem, 3vw, 2rem);
+}
+
+article {
+    padding: clamp(18px, 4vw, 32px);
+    background: #fffdf8;
+    border: 1px solid #d6d9c6;
+    border-radius: 12px;
+}
+
+p {
+    line-height: 1.65;
+    font-size: 1.05rem;
+    overflow-wrap: anywhere;
+}
+
+a {
+    color: #284222;
+}
+
+.button {
+    display: block;
+    width: 100%;
+    min-height: 44px;
+    padding: 15px 12px;
+    margin: 20px 0;
+    color: white;
+    background: #3c6334;
+    text-decoration: none;
+    text-align: center;
+    font-weight: bold;
+    border-radius: 12px;
+    line-height: 1.4;
+}
+
+.button:hover {
+    background: #254b28;
+}
+
+a:focus-visible {
+    outline: 3px solid #284222;
+    outline-offset: 4px;
+}
+</style>
+</head>
+
+<body>
+<main>
+
+<header>
+<img src="/A%20Little%20Wonder%20to%20Grow%20-%20Button.webp"
+alt="" width="1536" height="1024">
+
+<h1>A Little Wonder to Grow</h1>
+</header>
+
+<article>
+
+<h2>A World of Traditions — Together We Can!</h2>
+
+<p>While Christmas is a Christian holiday, many people around the world observe winter celebrations, each with their own beautiful traditions, stories, customs and cultural significance.</p>
+
+<p>Throughout history, even in times of great grief, conflict and hardship, humanity has found moments to lay down its differences and remember the small joys in life.</p>
+
+<p>Let us do that now.</p>
+
+<p>On December 24th, we are delighted to share a timeless literary classic, 'Twas the Night Before Christmas, for everyone to freely enjoy.</p>
+
+<a class="button" href="/TWAS%20NIGHT%20BEFORE%20CHRISTMAS%20FINAL%20BEE%20EDITION.pdf">
+’Twas the Night Before Xmas — Bee Edition
+</a>
+
+<p>We mean absolutely no disrespect to any culture, religion, belief or heritage. We are simply sharing a historical story that we find entertaining and hope you will enjoy as well.</p>
+
+<p><strong>And now, we invite the world to join us!</strong></p>
+
+<p>Do you have a traditional holiday story, cultural tale, historical poem or cherished celebration from your part of the world that you would love to share?</p>
+
+<p>We welcome submissions from all cultures, countries, religions and heritages. Stories and resources may be submitted for review and approval, with appropriate permissions, to be freely shared or linked within our growing library.</p>
+
+<p>Let us learn from one another, celebrate our differences and discover the beautiful traditions that make our world so wonderfully diverse.</p>
+
+<p><strong>No memberships. No subscriptions. No financial obligations.</strong></p>
+
+<p>Education, imagination and cultural understanding should be accessible to everyone.</p>
+
+<p>Help us expand the World of Shyneria so that ALL may be included.</p>
+
+<p>With kindness and respect,</p>
+
+<p>Shyneria Restoration Church</p>
+
+<p><strong>Together We Can!</strong></p>
+
+<p><a href="https://shyneria-restoration-church.pages.dev/">https://shyneria-restoration-church.pages.dev/</a></p>
+
+</article>
+
+<a class="button" href="index.html">
+Return to Shyneria
+</a>
+
+</main>
+</body>
+</html>
