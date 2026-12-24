@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -30,6 +29,50 @@ body {
     display: block;
     width: 100%;
     height: auto;
+}
+
+/* A LITTLE WONDER TO GROW */
+
+.kingdom-wrap {
+    position: relative;
+    width: 100%;
+    max-width: 850px;
+    margin: auto;
+}
+
+.wonder-link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    width: min(150px, 42vw);
+    margin: 8px 0 8px 12px;
+    color: #284222;
+    text-decoration: none;
+    font: bold 1rem/1.18 Georgia, serif;
+    text-align: center;
+    border-radius: 12px;
+    padding: 4px;
+}
+
+.wonder-link img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.wonder-link:hover {
+    background: #fffdf8;
+}
+
+@media (min-width: 1100px) {
+    .wonder-link {
+        position: absolute;
+        top: 9%;
+        right: 100%;
+        width: min(180px, calc((100vw - 850px) / 2 - 18px));
+        margin: 0 8px 0 0;
+    }
 }
 
 .portal {
@@ -203,6 +246,24 @@ footer {
 
 <main id="home">
 
+<div class="kingdom-wrap">
+
+<!-- A LITTLE WONDER TO GROW -->
+
+<a class="wonder-link"
+href="surprise.html"
+title="A Little Wonder to Grow">
+
+<img
+src="/A%20Little%20Wonder%20to%20Grow%20-%20Button.webp"
+alt=""
+width="1536"
+height="1024">
+
+<span>A LITTLE WONDER TO GROW</span>
+
+</a>
+
 <nav class="kingdom" aria-label="Main navigation">
 
 <img
@@ -267,6 +328,8 @@ aria-label="Contact Us"
 title="Contact Us"></a>
 
 </nav>
+
+</div>
 
 <!-- OUR STORY -->
 
