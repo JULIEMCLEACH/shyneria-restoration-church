@@ -23,6 +23,7 @@ body {
     width: 100%;
     max-width: 850px;
     margin: auto;
+    container-type: inline-size;
 }
 
 .kingdom img {
@@ -35,32 +36,38 @@ body {
 
 .wonder-link {
     position: absolute;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    left: 3%;
-    top: 6%;
-    width: 19%;
+    display: block;
+    left: 0%;
+    top: 7.5%;
+    width: 24%;
     z-index: 2;
     text-decoration: none;
-    color: #284222;
-    text-align: center;
-    border-radius: 12px;
+    cursor: pointer;
 }
 
 .wonder-link img {
+    display: block;
     width: 100%;
     height: auto;
 }
 
 .wonder-link span {
-    display: block;
-    padding: 3px;
-    font-size: clamp(10px, 1.6vw, 15px);
-    line-height: 1.15;
+    position: absolute;
+    top: 71%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 49%;
+    color: #fff5d5;
+    font-family: Georgia, serif;
+    font-size: clamp(7px, 1vw, 14px);
+    font-size: clamp(6px, 1.55cqw, 14px);
     font-weight: bold;
-    background: #fcf8ef;
-    border-radius: 6px;
+    line-height: 1.1;
+    text-align: center;
+    text-shadow:
+        1px 1px 2px #3c210c,
+        -1px -1px 1px #3c210c;
+    pointer-events: none;
 }
 
 .wonder-link:hover {
@@ -250,6 +257,7 @@ height="1536">
 
 <a class="wonder-link"
 href="surprise.html"
+aria-label="A Little Wonder to Grow"
 title="A Little Wonder to Grow">
 
 <img
@@ -258,7 +266,12 @@ alt=""
 width="1536"
 height="1024">
 
-<span>A LITTLE WONDER TO GROW</span>
+<span aria-hidden="true">
+A LITTLE<br>
+WONDER<br>
+TO GROW
+</span>
+
 </a>
 
 <a class="portal story"
