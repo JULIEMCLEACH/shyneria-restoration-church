@@ -33,46 +33,38 @@ body {
 
 /* A LITTLE WONDER TO GROW */
 
-.kingdom-wrap {
-    position: relative;
-    width: 100%;
-    max-width: 850px;
-    margin: auto;
-}
-
 .wonder-link {
+    position: absolute;
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 4px;
-    width: min(150px, 42vw);
-    margin: 8px 0 8px 12px;
-    color: #284222;
+    left: 3%;
+    top: 6%;
+    width: 19%;
+    z-index: 2;
     text-decoration: none;
-    font: bold 1rem/1.18 Georgia, serif;
+    color: #284222;
     text-align: center;
     border-radius: 12px;
-    padding: 4px;
 }
 
 .wonder-link img {
-    display: block;
     width: 100%;
     height: auto;
 }
 
-.wonder-link:hover {
-    background: #fffdf8;
+.wonder-link span {
+    display: block;
+    padding: 3px;
+    font-size: clamp(10px, 1.6vw, 15px);
+    line-height: 1.15;
+    font-weight: bold;
+    background: #fcf8ef;
+    border-radius: 6px;
 }
 
-@media (min-width: 1100px) {
-    .wonder-link {
-        position: absolute;
-        top: 9%;
-        right: 100%;
-        width: min(180px, calc((100vw - 850px) / 2 - 18px));
-        margin: 0 8px 0 0;
-    }
+.wonder-link:hover {
+    filter: brightness(1.08);
 }
 
 .portal {
@@ -246,7 +238,13 @@ footer {
 
 <main id="home">
 
-<div class="kingdom-wrap">
+<nav class="kingdom" aria-label="Main navigation">
+
+<img
+src="/images/Shyneria%E2%80%99s%20Enchanted%20Kingdom%20Poster.png"
+alt="Welcome to Shyneria. Open to find a kingdom inside."
+width="1024"
+height="1536">
 
 <!-- A LITTLE WONDER TO GROW -->
 
@@ -255,22 +253,13 @@ href="surprise.html"
 title="A Little Wonder to Grow">
 
 <img
-src="/A%20Little%20Wonder%20to%20Grow%20-%20Button.webp"
+src="/A%20Little%20Wonder%20to%20Grow%20-%20Button.png"
 alt=""
 width="1536"
 height="1024">
 
 <span>A LITTLE WONDER TO GROW</span>
-
 </a>
-
-<nav class="kingdom" aria-label="Main navigation">
-
-<img
-src="/images/Shyneria%E2%80%99s%20Enchanted%20Kingdom%20Poster.png"
-alt="Welcome to Shyneria. Open to find a kingdom inside."
-width="1024"
-height="1536">
 
 <a class="portal story"
 href="#our-story"
@@ -328,8 +317,6 @@ aria-label="Contact Us"
 title="Contact Us"></a>
 
 </nav>
-
-</div>
 
 <!-- OUR STORY -->
 
