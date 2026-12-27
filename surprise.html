@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -40,27 +41,56 @@ h1 {
     font-size: clamp(1.8rem, 4.5vw, 2.5rem);
 }
 
-h2 {
-    margin: 0 0 18px;
-    text-align: center;
-    font-size: clamp(1.45rem, 3vw, 2rem);
-}
-
 article {
     padding: clamp(18px, 4vw, 32px);
     background: #fffdf8;
     border: 1px solid #d6d9c6;
     border-radius: 12px;
+    text-align: center;
 }
 
-p {
-    line-height: 1.65;
-    font-size: 1.05rem;
-    overflow-wrap: anywhere;
+.animation {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 auto 30px;
+    border-radius: 12px;
 }
 
-a {
+.discovery-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+}
+
+.picture-button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    width: 220px;
+    max-width: 100%;
+    padding: 15px;
+    background: #fcf8ef;
+    border: 1px solid #d6d9c6;
+    border-radius: 12px;
     color: #284222;
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.picture-button img {
+    width: 100%;
+    height: 140px;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+
+.picture-button:hover {
+    background: #e9efdf;
+    transform: scale(1.03);
 }
 
 .button {
@@ -95,53 +125,37 @@ a:focus-visible {
 <header>
 <img
 src="/A%20Little%20Wonder%20to%20Grow%20-%20Button.png"
-alt=""
-width="1536"
-height="1024">
+alt="Acorn">
 
 <h1>A Little Wonder to Grow</h1>
 </header>
 
 <article>
 
-<h2>A World of Traditions — Together We Can!</h2>
+<img
+class="animation"
+src="/ShipLighthouseGif.gif"
+alt="An animated rainbow-sailed ship sailing near a lighthouse">
 
-<p>While Christmas is a Christian holiday, many people around the world observe winter celebrations, each with their own beautiful traditions, stories, customs and cultural significance.</p>
+<div class="discovery-buttons">
 
-<p>Throughout history, even in times of great grief, conflict and hardship, humanity has found moments to lay down its differences and remember the small joys in life.</p>
-
-<p>Let us do that now.</p>
-
-<p>On December 24th, we are delighted to share a timeless literary classic, 'Twas the Night Before Christmas, for everyone to freely enjoy.</p>
-
-<a class="button"
-href="/TWAS%20NIGHT%20BEFORE%20CHRISTMAS%20FINAL%20BEE%20EDITION.pdf">
-’Twas the Night Before Xmas — Bee Edition
+<a class="picture-button"
+href="/History%20of%20Cinnamon.pdf">
+<img
+src="/Cinnamon%20Button.png"
+alt="">
+<span>Discover Cinnamon</span>
 </a>
 
-<p>We mean absolutely no disrespect to any culture, religion, belief or heritage. We are simply sharing a historical story that we find entertaining and hope you will enjoy as well.</p>
+<a class="picture-button"
+href="/masks.html">
+<img
+src="/Vibrant%20Feathered%20Masquerade%20Mask.png"
+alt="">
+<span>Mask Collections</span>
+</a>
 
-<p><strong>And now, we invite the world to join us!</strong></p>
-
-<p>Do you have a traditional holiday story, cultural tale, historical poem or cherished celebration from your part of the world that you would love to share?</p>
-
-<p>We welcome submissions from all cultures, countries, religions and heritages. Stories and resources may be submitted for review and approval, with appropriate permissions, to be freely shared or linked within our growing library.</p>
-
-<p>Let us learn from one another, celebrate our differences and discover the beautiful traditions that make our world so wonderfully diverse.</p>
-
-<p><strong>No memberships. No subscriptions. No financial obligations.</strong></p>
-
-<p>Education, imagination and cultural understanding should be accessible to everyone.</p>
-
-<p>Help us expand the World of Shyneria so that ALL may be included.</p>
-
-<p>With kindness and respect,</p>
-
-<p>Shyneria Restoration Church</p>
-
-<p><strong>Together We Can!</strong></p>
-
-<p><a href="https://shyneria-restoration-church.pages.dev/">https://shyneria-restoration-church.pages.dev/</a></p>
+</div>
 
 </article>
 
