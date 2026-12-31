@@ -27,6 +27,34 @@ img {
     height: auto;
 }
 
+.mask-collection {
+    background: #fffdf5;
+    border: 2px solid #c9a45c;
+    border-radius: 15px;
+    padding: 20px;
+    margin: 30px 0;
+}
+
+.mask-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.mask-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-width: 0;
+}
+
+.mask-card img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
 .button {
     display: block;
     padding: 15px;
@@ -36,6 +64,16 @@ img {
     text-decoration: none;
     font-weight: bold;
     border-radius: 12px;
+}
+
+.mask-card .button {
+    margin: 12px 0 0;
+}
+
+@media (max-width: 600px) {
+    .mask-gallery {
+        grid-template-columns: 1fr;
+    }
 }
 </style>
 </head>
@@ -48,9 +86,69 @@ alt="Colorful masquerade mask">
 
 <h1>Mask Collections</h1>
 
-<h2>Coming Soon!</h2>
+<h2>January 2027 Mask Collection</h2>
 
-<p>Our January 2027 Mask Collection is on its way!</p>
+<p>Choose your favorite animal mask! Download, print, color, and let your imagination grow!</p>
+
+<!-- GIRAFFE MASK COLLECTION -->
+
+<div class="mask-collection">
+
+<h2>🦒 Giraffe Mask</h2>
+
+<div class="mask-gallery">
+
+<div class="mask-card">
+<a href="/GIRAFFE%20COLORED.png" target="_blank" rel="noopener">
+<img src="/GIRAFFE%20COLORED.png" alt="Colored giraffe mask">
+</a>
+<a class="button" href="/GIRAFFE%20COLORED.png" download>
+DOWNLOAD COLORED MASK
+</a>
+</div>
+
+<div class="mask-card">
+<a href="/GIRAFFE%20BLACK%20AND%20WHITE.png" target="_blank" rel="noopener">
+<img src="/GIRAFFE%20BLACK%20AND%20WHITE.png" alt="Black and white giraffe mask">
+</a>
+<a class="button" href="/GIRAFFE%20BLACK%20AND%20WHITE.png" download>
+DOWNLOAD AND COLOR
+</a>
+</div>
+
+</div>
+</div>
+
+<!-- KANGAROO MASK COLLECTION -->
+
+<div class="mask-collection">
+
+<h2>🦘 Kangaroo Mask</h2>
+
+<div class="mask-gallery">
+
+<div class="mask-card">
+<a href="/KANGAROO%20COLORED.png" target="_blank" rel="noopener">
+<img src="/KANGAROO%20COLORED.png" alt="Colored kangaroo mask">
+</a>
+<a class="button" href="/KANGAROO%20COLORED.png" download>
+DOWNLOAD COLORED MASK
+</a>
+</div>
+
+<div class="mask-card">
+<a href="/KANGAROO%20BLACK%20AND%20WHITE.png" target="_blank" rel="noopener">
+<img src="/KANGAROO%20BLACK%20AND%20WHITE.png" alt="Black and white kangaroo mask">
+</a>
+<a class="button" href="/KANGAROO%20BLACK%20AND%20WHITE.png" download>
+DOWNLOAD AND COLOR
+</a>
+</div>
+
+</div>
+</div>
+
+<!-- ADD FUTURE MASKS HERE -->
 
 <p>Let your imagination grow!</p>
 
