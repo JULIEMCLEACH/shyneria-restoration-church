@@ -96,6 +96,28 @@ p {
     grid-column-start: 1;
 }
 
+.year-archive {
+    background: #fffdf8;
+    border: 1px solid #d6d9c6;
+    border-radius: 12px;
+    padding: 12px;
+    margin: 24px 0;
+}
+
+.year-archive summary {
+    cursor: pointer;
+    background: #284222;
+    color: white;
+    border-radius: 10px;
+    padding: 16px 24px;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.year-archive summary:hover {
+    background: #3c6334;
+}
+
 .celebration-gif {
     display: block;
     width: 100%;
@@ -111,7 +133,8 @@ p {
     margin: 20px auto;
 }
 
-a:focus-visible {
+a:focus-visible,
+summary:focus-visible {
     outline: 3px solid #284222;
     outline-offset: 3px;
 }
@@ -133,9 +156,12 @@ a:focus-visible {
 
 <p>Choose your favorite coloring page, download it, print it, and let your imagination bring it to life! Check back for new coloring adventures.</p>
 
-<div class="coloring-gallery">
+<!-- 2026 COLORING PAGE ARCHIVE -->
 
-<!-- COLORING PAGE 1 -->
+<details class="year-archive">
+<summary>2026</summary>
+
+<div class="coloring-gallery">
 
 <div class="coloring-card">
 <a href="ColoringPage1.png" target="_blank" rel="noopener">
@@ -144,16 +170,12 @@ a:focus-visible {
 <a class="button" href="ColoringPage1.png" download>DOWNLOAD PAGE 1</a>
 </div>
 
-<!-- COLORING PAGE 2 -->
-
 <div class="coloring-card">
 <a href="ColoringPage2.png" target="_blank" rel="noopener">
 <img src="ColoringPage2.png" alt="Free Coloring Page 2" loading="lazy">
 </a>
 <a class="button" href="ColoringPage2.png" download>DOWNLOAD PAGE 2</a>
 </div>
-
-<!-- COLORING PAGE 3 -->
 
 <div class="coloring-card">
 <a href="ColoringPage3.png" target="_blank" rel="noopener">
@@ -162,16 +184,12 @@ a:focus-visible {
 <a class="button" href="ColoringPage3.png" download>DOWNLOAD PAGE 3</a>
 </div>
 
-<!-- COLORING PAGE 4 -->
-
 <div class="coloring-card">
 <a href="ColoringPage4.png" target="_blank" rel="noopener">
 <img src="ColoringPage4.png" alt="Free Coloring Page 4" loading="lazy">
 </a>
 <a class="button" href="ColoringPage4.png" download>DOWNLOAD PAGE 4</a>
 </div>
-
-<!-- COLORING PAGE 5 -->
 
 <div class="coloring-card">
 <a href="ColoringPage5.pdf" target="_blank" rel="noopener">
@@ -180,16 +198,12 @@ a:focus-visible {
 <a class="button" href="ColoringPage5.pdf" download>DOWNLOAD PAGE 5</a>
 </div>
 
-<!-- COLORING PAGE 6 -->
-
 <div class="coloring-card">
 <a href="ColoringPage6.pdf" target="_blank" rel="noopener">
 <canvas data-pdf="ColoringPage6.pdf" role="img" aria-label="Free Coloring Page 6"></canvas>
 </a>
 <a class="button" href="ColoringPage6.pdf" download>DOWNLOAD PAGE 6</a>
 </div>
-
-<!-- COLORING PAGE 7 -->
 
 <div class="coloring-card">
 <a href="ColoringPage7.pdf" target="_blank" rel="noopener">
@@ -198,16 +212,12 @@ a:focus-visible {
 <a class="button" href="ColoringPage7.pdf" download>DOWNLOAD PAGE 7</a>
 </div>
 
-<!-- COLORING PAGE 8 COLORED -->
-
 <div class="coloring-card page-eight-start">
 <a href="Coloring%20Page%208%20Colored.pdf" target="_blank" rel="noopener">
 <canvas data-pdf="Coloring%20Page%208%20Colored.pdf" role="img" aria-label="Coloring Page 8 Colored"></canvas>
 </a>
 <a class="button" href="Coloring%20Page%208%20Colored.pdf" download>DOWNLOAD PAGE 8 COLORED</a>
 </div>
-
-<!-- COLORING PAGE 8A -->
 
 <div class="coloring-card">
 <a href="Coloring%20Page%208A.pdf" target="_blank" rel="noopener">
@@ -216,16 +226,12 @@ a:focus-visible {
 <a class="button" href="Coloring%20Page%208A.pdf" download>DOWNLOAD PAGE 8A</a>
 </div>
 
-<!-- COLORING PAGE 8B -->
-
 <div class="coloring-card">
 <a href="Coloring%20Page%208B.pdf" target="_blank" rel="noopener">
 <canvas data-pdf="Coloring%20Page%208B.pdf" role="img" aria-label="Free Coloring Page 8B"></canvas>
 </a>
 <a class="button" href="Coloring%20Page%208B.pdf" download>DOWNLOAD PAGE 8B</a>
 </div>
-
-<!-- COLORING PAGE 9A -->
 
 <div class="coloring-card page-nine-start">
 <a href="ColoringPage9%20A.pdf" target="_blank" rel="noopener">
@@ -234,16 +240,12 @@ a:focus-visible {
 <a class="button" href="ColoringPage9%20A.pdf" download>DOWNLOAD PAGE 9A</a>
 </div>
 
-<!-- COLORING PAGE 9B -->
-
 <div class="coloring-card">
 <a href="ColoringPage9%20B.pdf" target="_blank" rel="noopener">
 <canvas data-pdf="ColoringPage9%20B.pdf" role="img" aria-label="Free Coloring Page 9B"></canvas>
 </a>
 <a class="button" href="ColoringPage9%20B.pdf" download>DOWNLOAD PAGE 9B</a>
 </div>
-
-<!-- COLORING PAGE 9C -->
 
 <div class="coloring-card">
 <a href="ColoringPage9%20C.pdf" target="_blank" rel="noopener">
@@ -252,16 +254,12 @@ a:focus-visible {
 <a class="button" href="ColoringPage9%20C.pdf" download>DOWNLOAD PAGE 9C</a>
 </div>
 
-<!-- COLORING PAGE 10 -->
-
 <div class="coloring-card">
 <a href="ColoringPage10.JPG" target="_blank" rel="noopener">
 <img src="ColoringPage10.JPG" alt="Free Coloring Page 10" loading="lazy">
 </a>
 <a class="button" href="ColoringPage10.JPG" download>DOWNLOAD PAGE 10</a>
 </div>
-
-<!-- COLORING PAGE 11 -->
 
 <div class="coloring-card">
 <a href="ColoringPage11.png" target="_blank" rel="noopener">
@@ -270,8 +268,6 @@ a:focus-visible {
 <a class="button" href="ColoringPage11.png" download>DOWNLOAD PAGE 11</a>
 </div>
 
-<!-- COLORING PAGE 12 -->
-
 <div class="coloring-card">
 <a href="ColoringPage12.png" target="_blank" rel="noopener">
 <img src="ColoringPage12.png" alt="Free Coloring Page 12" loading="lazy">
@@ -279,13 +275,48 @@ a:focus-visible {
 <a class="button" href="ColoringPage12.png" download>DOWNLOAD PAGE 12</a>
 </div>
 
-<!-- COLORING PAGE 13 -->
-
 <div class="coloring-card">
 <a href="ColoringPage13.png" target="_blank" rel="noopener">
 <img src="ColoringPage13.png" alt="Free Coloring Page 13" loading="lazy">
 </a>
 <a class="button" href="ColoringPage13.png" download>DOWNLOAD PAGE 13</a>
+</div>
+
+</div>
+</details>
+
+<!-- CURRENT COLORING PAGES -->
+
+<h2>New Coloring Adventures!</h2>
+
+<div class="coloring-gallery">
+
+<div class="coloring-card">
+<a href="Bee%20and%20Spider%20Bake%20Cookies.png" target="_blank" rel="noopener">
+<img src="Bee%20and%20Spider%20Bake%20Cookies.png" alt="Bee and Spider Bake Cookies" loading="lazy">
+</a>
+<a class="button" href="Bee%20and%20Spider%20Bake%20Cookies.png" download>BEE AND SPIDER BAKE COOKIES</a>
+</div>
+
+<div class="coloring-card">
+<a href="Bee%20and%20Spider%20Snowball%20Fun.png" target="_blank" rel="noopener">
+<img src="Bee%20and%20Spider%20Snowball%20Fun.png" alt="Bee and Spider Snowball Fun" loading="lazy">
+</a>
+<a class="button" href="Bee%20and%20Spider%20Snowball%20Fun.png" download>BEE AND SPIDER SNOWBALL FUN</a>
+</div>
+
+<div class="coloring-card">
+<a href="Celebrate%20Growth%20Tea%20Table.png" target="_blank" rel="noopener">
+<img src="Celebrate%20Growth%20Tea%20Table.png" alt="Celebrate Growth Tea Table" loading="lazy">
+</a>
+<a class="button" href="Celebrate%20Growth%20Tea%20Table.png" download>CELEBRATE GROWTH TEA TABLE</a>
+</div>
+
+<div class="coloring-card">
+<a href="Joyful%20Bee%20and%20Spider%20Snowball%20Fight.png" target="_blank" rel="noopener">
+<img src="Joyful%20Bee%20and%20Spider%20Snowball%20Fight.png" alt="Joyful Bee and Spider Snowball Fight" loading="lazy">
+</a>
+<a class="button" href="Joyful%20Bee%20and%20Spider%20Snowball%20Fight.png" download>JOYFUL BEE AND SPIDER SNOWBALL FIGHT</a>
 </div>
 
 <!-- ADD FUTURE COLORING PAGES HERE -->
